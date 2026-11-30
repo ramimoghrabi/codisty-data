@@ -1,0 +1,89 @@
+{
+ "id": "creamy-broth-cooked-garlic-parmesan-pasta",
+ "title": "Creamy One-Pot Garlic Parmesan Pasta with Chicken",
+ "summary": "Small pasta simmered right in the broth until it turns silky, with tender chicken, garlic and Parmesan. One pot, no draining.",
+ "ingredients": [
+  "1 tbsp olive oil",
+  "1 lb chicken breast, cut into bite-size pieces",
+  "4 cloves garlic, minced",
+  "12 oz pasta",
+  "3 cups chicken broth",
+  "1 cup water",
+  "½ cup heavy cream",
+  "2 tbsp butter",
+  "3 oz grated parmesan",
+  "1 tsp garlic powder",
+  "1 tsp onion powder",
+  "1 tsp Italian seasoning",
+  "1 tsp salt",
+  "½ tsp black pepper",
+  "5 oz baby spinach"
+ ],
+ "query": "parmesan pasta",
+ "options": [
+  {
+   "n": 1,
+   "title": "Migwell's Prosciutto Parmesan Pasta",
+   "credit": "Howdy, I'm H. Michael Karshis · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/48889115061@N01/5985464671",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/6007/5985464671_ce5c8b2b40_b.jpg"
+  },
+  {
+   "n": 2,
+   "title": "Prosciutto Asparagus and Parmesan Pasta",
+   "credit": "kae71463 · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/75231152@N00/7883948082",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/8444/7883948082_4c18c392d2_b.jpg"
+  },
+  {
+   "n": 3,
+   "title": "Shrimp parmesan pasta",
+   "credit": "Tim Rodenberg · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/24556804@N04/6144488101",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/6205/6144488101_7a802160cc_b.jpg"
+  },
+  {
+   "n": 4,
+   "title": "Creamy pumpkin Parmesan pasta",
+   "credit": "veritatem · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/66722164@N00/23761509210",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/5682/23761509210_3709b64b69_b.jpg"
+  },
+  {
+   "n": 5,
+   "title": "Mmm... penne rigate with fresh sauce and cheeses",
+   "credit": "jeffreyw · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/7927684@N03/7815288214",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/8302/7815288214_32ae0b8846_b.jpg"
+  },
+  {
+   "n": 6,
+   "title": "Bacon & mushroom pasta",
+   "credit": "docbaty · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/14052355@N04/2530861144",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/2329/2530861144_495dd53c5f_b.jpg"
+  },
+  {
+   "n": 7,
+   "title": "Spaghetti with Meatballs 02",
+   "credit": "TheCulinaryGeek · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/72949902@N00/5076895324",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/4002/5076895324_eb95e268db_b.jpg"
+  },
+  {
+   "n": 8,
+   "title": "veggie pasta bento",
+   "credit": "gamene · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/12670507@N02/3948839857",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/2532/3948839857_ae6024a6c6_b.jpg"
+  }
+ ]
+}
