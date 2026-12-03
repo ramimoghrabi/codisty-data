@@ -1,0 +1,83 @@
+{
+ "id": "lentil-feta-potato-skillet-pie",
+ "title": "Lentil & Feta Potato-Topped Skillet Pie",
+ "summary": "Savory spinach lentil filling under a golden mashed potato crust, with feta for a salty bite.",
+ "ingredients": [
+  "1 ½ cups brown lentils",
+  "2 lb potatoes, peeled and cut into chunks",
+  "2 tbsp butter",
+  "¼ cup milk",
+  "2 eggs",
+  "1 tbsp olive oil",
+  "1 onion, diced",
+  "2 carrots, diced",
+  "3 cloves garlic, minced",
+  "2 tbsp tomato paste",
+  "1 tsp ground cumin",
+  "1 tsp paprika",
+  "1 tsp dried oregano",
+  "5 oz spinach",
+  "6 oz feta, crumbled",
+  "1 ½ tsp salt",
+  "½ tsp black pepper"
+ ],
+ "query": "skillet pie",
+ "options": [
+  {
+   "n": 1,
+   "title": "Mole skillet pie",
+   "credit": "dogplusplus · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/96626920@N08/28309725587",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/1763/28309725587_1f3abb6913_b.jpg"
+  },
+  {
+   "n": 2,
+   "title": "Afternoon Cooking",
+   "credit": "dbnunley · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/42986213@N02/9906531893",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/5541/9906531893_0d69f179c8_b.jpg"
+  },
+  {
+   "n": 3,
+   "title": "Tamale Pie",
+   "credit": "scubadive67 · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/71217725@N00/35249099",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/30/35249099_cc5f8fc46c.jpg"
+  },
+  {
+   "n": 4,
+   "title": "Leftovers for Breakfast",
+   "credit": "Cooking With Lon · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/47123049@N07/6066608294",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/6191/6066608294_b0a7c87a08_b.jpg"
+  },
+  {
+   "n": 5,
+   "title": "Rustic Skillet Apple Pie",
+   "credit": "LearningLark · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/44282411@N04/6674884863",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/7003/6674884863_05623e01de_b.jpg"
+  },
+  {
+   "n": 6,
+   "title": "Soy Cheezy Monkey Bread",
+   "credit": "Vegan Feast Catering · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/25128194@N02/4223933587",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/2522/4223933587_593e94c2cb_b.jpg"
+  },
+  {
+   "n": 7,
+   "title": "Blueberry Stuffed Swedish Pancake",
+   "credit": "Vegan Feast Catering · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/25128194@N02/3625625820",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/3397/3625625820_528281e983_b.jpg"
+  }
+ ]
+}
