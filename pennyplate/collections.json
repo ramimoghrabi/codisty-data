@@ -59,5 +59,63 @@
    "rajma",
    "minestrone"
   ]
+ },
+ {
+  "id": "potato-night-2026-12-07",
+  "title": "🥔 Potato Night Dinners",
+  "subtitle": "Hanukkah week calls for crispy, cozy potatoes.",
+  "until": "2026-12-14",
+  "recipes": [
+   "crispy-potato-latkes-with-eggs-and-cucumber-yogurt",
+   "batata-harra-eggs",
+   "loaded-baked-potatoes",
+   "creamy-potato-soup",
+   "shepherds-pie",
+   "cheesy-potato-egg-breakfast-skillet",
+   "smoky-potato-kale-white-bean-skillet",
+   "sheet-pan-chicken-potatoes",
+   "greek-lemon-chicken",
+   "lemon-potato-chickpea-tray-bake",
+   "cheesy-beef-potato-casserole"
+  ]
+ },
+ {
+  "id": "cold-night-bakes-2026-12-07",
+  "title": "🧀 Cold-Night Cheesy Bakes",
+  "subtitle": "Bubbling pasta and cheese for the chilly week ahead.",
+  "until": "2026-12-14",
+  "recipes": [
+   "buffalo-chicken-mac-and-cheese",
+   "ramen-lasagna-skillet",
+   "baked-ziti",
+   "million-dollar-spaghetti-bake",
+   "cheesy-chicken-rice-bake",
+   "creamy-beef-spaghetti-bake",
+   "broccoli-mac-cheese",
+   "three-bean-chili-mac",
+   "no-boil-chicken-marinara-pasta-bake",
+   "creamy-white-bean-spinach-pasta-bake",
+   "spinach-ricotta-lasagna-roll-ups"
+  ]
+ },
+ {
+  "id": "twenty-minute-2026-12-07",
+  "title": "⚡ 20-Minute Weeknights",
+  "subtitle": "Fast dinners for busy December evenings.",
+  "until": "2026-12-14",
+  "recipes": [
+   "sloppy-joes",
+   "tuna-melts",
+   "aglio-e-olio",
+   "egg-fried-rice",
+   "thai-basil-chicken",
+   "upgraded-ramen",
+   "garlic-shrimp-orzo-spinach-feta",
+   "quick-coconut-shrimp-curry",
+   "chili-lime-shrimp-tacos",
+   "ginger-shrimp-bok-choy-noodles",
+   "greek-chicken-gyro-pitas",
+   "huevos-rancheros"
+  ]
  }
 ]
