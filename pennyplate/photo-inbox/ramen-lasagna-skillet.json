@@ -1,0 +1,45 @@
+{
+ "id": "ramen-lasagna-skillet",
+ "title": "Ramen Lasagna Skillet",
+ "summary": "Instant ramen noodles layered with beef marinara, ricotta and melted mozzarella, all in one pan.",
+ "ingredients": [
+  "12 oz ground beef",
+  "1 onion, diced",
+  "3 cloves garlic, minced",
+  "1 tbsp olive oil",
+  "24 oz marinara sauce",
+  "1 cup water",
+  "1 tsp Italian seasoning",
+  "½ tsp salt",
+  "3 instant ramen noodle blocks, seasoning packets discarded",
+  "6 oz ricotta",
+  "4 oz shredded mozzarella"
+ ],
+ "query": "lasagna skillet",
+ "options": [
+  {
+   "n": 1,
+   "title": "Non-stuffed tomatoes",
+   "credit": "Scott Teresi · CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/35903175@N02/4199022650",
+   "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "src": "https://live.staticflickr.com/2719/4199022650_a644ac4ed8_b.jpg"
+  },
+  {
+   "n": 2,
+   "title": "Stuffed tomatoes",
+   "credit": "Scott Teresi · CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/35903175@N02/3481238184",
+   "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "src": "https://live.staticflickr.com/3562/3481238184_931bb0b19b_b.jpg"
+  },
+  {
+   "n": 3,
+   "title": "Vegan skillet sweet potato lasagna",
+   "credit": "veritatem · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/66722164@N00/24238961527",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/4681/24238961527_7343b419b4_b.jpg"
+  }
+ ]
+}
