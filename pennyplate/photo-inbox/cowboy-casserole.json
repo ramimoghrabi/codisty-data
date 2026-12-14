@@ -1,0 +1,31 @@
+{
+ "id": "cowboy-casserole",
+ "title": "Cowboy Casserole",
+ "summary": "Seasoned beef and beans under a crispy, cheesy tater tot blanket. The cheap Southern-style bake families keep sharing.",
+ "ingredients": [
+  "1 lb ground beef",
+  "1 onion, diced",
+  "3 cloves garlic, minced",
+  "1 tbsp chili powder",
+  "1 tsp ground cumin",
+  "1 tsp paprika",
+  "1 tsp salt",
+  "½ tsp black pepper",
+  "1 (15 oz) can pinto beans, drained",
+  "1 (14.5 oz) can diced tomatoes",
+  "1 cup frozen corn",
+  "8 oz cheddar cheese, shredded",
+  "1 lb frozen tater tots"
+ ],
+ "query": "Cowboy Casserole",
+ "options": [
+  {
+   "n": 1,
+   "title": "img_7448",
+   "credit": "samurai_dave · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/88657298@N00/4933091787",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/4101/4933091787_b018789e17_b.jpg"
+  }
+ ]
+}
