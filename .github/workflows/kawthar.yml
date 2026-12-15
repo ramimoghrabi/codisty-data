@@ -1,66 +1,58 @@
-# Kawthar's living library (latmiyat, majalis, lectures, recited duas, live
-# shrine streams). Every hour: apply the editors' decisions and the Studio's
-# audio, and pull new videos and episodes when the Studio's pullers say so
-# (Imports → Collecting: how often, which hours, Run now), then publish
-# public/kawthar/feed.json.
-# Studio's "Refresh now" sends the kawthar-refresh dispatch.
+# Rayati's library is built and published on the app's own server (Kawthar repo,
+# Studio/library). App versions up to 1.0 (101) still read it here, at
+# data.codisty.com/kawthar, so this job only copies the finished files over.
+# When the server can't be reached, the last copy stays.
 name: Kawthar library
 on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
-    inputs:
-      discover:
-        description: Also search Apple Podcasts for new shows
-        type: boolean
-        default: false
-      apple_music:
-        description: "Apple Music: '1' refresh reciters, 'discover' search the whole catalogue (about 75 minutes)"
-        type: string
-        default: ""
-  repository_dispatch:
-    types: [kawthar-refresh]
 
 concurrency:
   group: kawthar
   cancel-in-progress: false
 
 jobs:
-  update:
+  copy:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 15
     permissions:
       contents: write
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: Build the library
+      - name: Copy the library from Rayati's server
         env:
-          KAWTHAR_DISCOVER: ${{ (inputs.discover && '1') || '' }}
-          KAWTHAR_APPLE_MUSIC: ${{ inputs.apple_music }}
-          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-          KAWTHAR_SITE: https://orange-nightingale-935847.hostingersite.com
-        run: python kawthar/build_feed.py
+          SITE: https://orange-nightingale-935847.hostingersite.com
+        run: |
+          curl -fsS --ipv4 --retry 8 --retry-delay 20 --retry-all-errors --connect-timeout 20 --max-time 120 \
+            -o "$RUNNER_TEMP/library.tar.gz" "$SITE/library/library.tar.gz"
+          mkdir "$RUNNER_TEMP/new"
+          tar -xzf "$RUNNER_TEMP/library.tar.gz" -C "$RUNNER_TEMP/new"
+          python3 -I - "$RUNNER_TEMP/new" <<'PY'
+          import json, os, sys
+          d = sys.argv[1]
+          feed = json.load(open(os.path.join(d, "feed.json"), encoding="utf-8"))
+          assert len(feed["sources"]) > 500 and len(feed["items"]) > 2000, "the library looks incomplete: the last copy stays"
+          print(len(feed["sources"]), "reciters,", len(feed["items"]), "recordings,", len(os.listdir(os.path.join(d, "sources"))), "channels, built", feed["generated"])
+          PY
+          rm -rf public/kawthar/sources
+          cp -r "$RUNNER_TEMP/new/." public/kawthar/
       - id: commit
         name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add kawthar/catalog.json public/kawthar
-          if [ -f kawthar/applemusic_state.json ]; then git add kawthar/applemusic_state.json; fi
-          if [ -d kawthar/archive ]; then git add -A kawthar/archive; fi
+          git add -A public/kawthar
           if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
-          git commit -m "Kawthar library $(date -u +%Y-%m-%dT%H:%MZ)"
+          git commit -q -m "Kawthar library $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 5; done
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
   deploy:
-    needs: update
-    if: needs.update.outputs.changed == 'true'
+    needs: copy
+    if: needs.copy.outputs.changed == 'true'
     permissions:
       contents: read
       pages: write

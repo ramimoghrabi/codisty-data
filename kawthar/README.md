@@ -1,3 +1,7 @@
+> **Moved (December 15, 2026).** The library is now built on Rayati's own server from the Kawthar repo (`Studio/library`).
+> The builder and seed files here are no longer run. `.github/workflows/kawthar.yml` only copies the finished files to
+> `public/kawthar`, for app versions up to 1.0 (101).
+
 # Kawthar — living library
 
 Data for the Kawthar app's Listen tab: latmiyat, nauha, majalis, lectures,
