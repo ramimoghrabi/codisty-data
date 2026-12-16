@@ -1,0 +1,94 @@
+{
+ "id": "egg-roll-in-a-bowl-meal-prep",
+ "title": "Egg Roll in a Bowl Meal-Prep Lunches",
+ "summary": "All the egg roll flavor without the wrapper: seasoned pork and cabbage over rice that reheats beautifully.",
+ "ingredients": [
+  "1 cup long grain rice",
+  "1 tbsp vegetable oil",
+  "1 lb ground pork",
+  "4 cloves garlic, minced",
+  "1 tbsp grated ginger",
+  "1 small head cabbage, shredded",
+  "2 carrots, grated",
+  "3 tbsp soy sauce",
+  "1 tbsp rice vinegar",
+  "1 tsp sesame oil",
+  "½ tsp black pepper",
+  "3 green onions, sliced"
+ ],
+ "query": "a bowl",
+ "options": [
+  {
+   "n": 1,
+   "title": "Bowling ball",
+   "credit": "jonkeelty · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/49976436@N00/462798816",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/206/462798816_d979691483_b.jpg"
+  },
+  {
+   "n": 2,
+   "title": "North Korea - Bowling",
+   "credit": "Roman Harak · CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/51812388@N02/5015250957",
+   "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "src": "https://live.staticflickr.com/4133/5015250957_b3778ef97b_b.jpg"
+  },
+  {
+   "n": 3,
+   "title": "Dog Food Bowl",
+   "credit": "JnL · CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/27503925@N00/48331634",
+   "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "src": "https://live.staticflickr.com/31/48331634_71df91501e_b.jpg"
+  },
+  {
+   "n": 4,
+   "title": "Vintage Green Depression Glass Mixing/Batter Bowl with Lid and Handle - Made in ths USA by D&B CO./US Glass",
+   "credit": "GranniesKitchen · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/47600671@N04/5240767550",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/5050/5240767550_32f054e855_b.jpg"
+  },
+  {
+   "n": 5,
+   "title": "Bowl Me Over",
+   "credit": "jeff_golden · CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/46868900@N00/4528696167",
+   "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "src": "https://live.staticflickr.com/4021/4528696167_88fb673dbb.jpg"
+  },
+  {
+   "n": 6,
+   "title": "Vintage Green Depression Glass Mixing/Batter Bowl with Lid and Handle - Made in ths USA by D&B CO./US Glass",
+   "credit": "GranniesKitchen · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/47600671@N04/5240170227",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/5285/5240170227_224e2d2b43_b.jpg"
+  },
+  {
+   "n": 7,
+   "title": "Bowling Girl Niko",
+   "credit": "myvirtuallady · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/8976388@N04/1325922495",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/1167/1325922495_0aa1f262c7_m.jpg"
+  },
+  {
+   "n": 8,
+   "title": "Two fraction bowls",
+   "credit": "rgieseking · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/65261618@N02/7719007938",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/8294/7719007938_7fc49024dd_b.jpg"
+  },
+  {
+   "n": 9,
+   "title": "Bowl of clouds",
+   "credit": "kevin dooley · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/12836528@N00/2511369048",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/3272/2511369048_c17a1fb442_b.jpg"
+  }
+ ]
+}
