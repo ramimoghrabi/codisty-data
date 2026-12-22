@@ -1,59 +1,5 @@
 [
  {
-  "id": "christmas-week-comfort-2026-12-14",
-  "title": "🎄 Christmas-Week Comfort",
-  "subtitle": "Cozy, make-ahead dinners for the busiest week of the year",
-  "until": "2026-12-21",
-  "recipes": [
-   "cowboy-casserole",
-   "sausage-gravy-biscuit-bake",
-   "shepherds-pie",
-   "chicken-pot-pie-skillet",
-   "budget-pot-roast-garlic-mash",
-   "baked-ziti",
-   "million-dollar-spaghetti-bake",
-   "cheesy-beef-potato-casserole",
-   "slow-cooker-chicken-and-dumplings",
-   "hamburger-steaks-onion-gravy-rice"
-  ]
- },
- {
-  "id": "flat-broke-comfort-2026-12-14",
-  "title": "💸 Flat-Broke Comfort Food",
-  "subtitle": "Viral budget dinners that stretch every dollar",
-  "until": "2026-12-21",
-  "recipes": [
-   "cowboy-casserole",
-   "hamburger-steaks-onion-gravy-rice",
-   "smoky-red-beans-and-rice",
-   "split-pea-soup",
-   "creamy-potato-soup",
-   "mexican-rice-beans",
-   "one-pot-kielbasa-cabbage-potato-supper",
-   "beef-cabbage-rice-skillet",
-   "red-lentil-dal",
-   "spaghetti-marinara"
-  ]
- },
- {
-  "id": "winter-solstice-soups-2026-12-14",
-  "title": "🥣 Solstice Soups & Stews",
-  "subtitle": "Warm bowls for the longest nights of the year",
-  "until": "2026-12-21",
-  "recipes": [
-   "chicken-noodle-soup",
-   "beef-bean-chili",
-   "tuscan-white-bean-soup",
-   "lasagna-soup",
-   "shorbat-adas",
-   "greek-lentil-soup",
-   "slow-cooker-beef-stew",
-   "big-batch-sausage-potato-kale-soup",
-   "avgolemono-chicken-orzo-soup",
-   "big-batch-white-bean-chicken-chili"
-  ]
- },
- {
   "id": "holiday-mornings-2026-12-21",
   "title": "🎄 Holiday Morning Breakfasts",
   "subtitle": "Cozy cinnamon-and-egg breakfasts for the days off.",
