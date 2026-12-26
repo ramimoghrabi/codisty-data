@@ -1,0 +1,139 @@
+[
+ {
+  "id": "big-batch-italian-wedding-soup",
+  "title": "Big-Batch Italian Wedding-Style Soup",
+  "summary": "Tender turkey meatballs, orzo and spinach in a savory garlic broth. Make a big pot and freeze half for another night.",
+  "cuisine": "italian",
+  "diets": [],
+  "meal": "dinner",
+  "servings": 8,
+  "minutes": 55,
+  "equipment": [
+   "oven",
+   "stovetop"
+  ],
+  "emoji": "🍲",
+  "tint": "sage",
+  "keepsDays": 4,
+  "tags": [
+   "freezer",
+   "one-pot",
+   "kid-friendly"
+  ],
+  "ingredients": [
+   "1 ½ lb ground turkey",
+   "½ cup breadcrumbs",
+   "1 egg",
+   "¼ cup grated parmesan",
+   "1 tsp garlic powder",
+   "1 tsp dried oregano",
+   "1 ½ tsp salt",
+   "1 tbsp olive oil",
+   "1 onion, diced",
+   "3 carrots, diced",
+   "3 stalks celery, diced",
+   "4 cloves garlic, minced",
+   "2 (32 oz) cartons chicken broth",
+   "4 cups water",
+   "1 tsp Italian seasoning",
+   "1 cup orzo",
+   "1 (10 oz) bag spinach"
+  ],
+  "steps": [
+   "Heat the oven to 400°F (200°C). Mix the turkey, breadcrumbs, egg, parmesan, garlic powder, oregano and 1 tsp of the salt, then roll into small meatballs about 1 inch wide.",
+   "Bake the meatballs on a lined sheet pan for 15 minutes until cooked through and lightly browned.",
+   "Heat the oil in a large pot over medium heat and cook the onion, carrots and celery for 8 minutes until soft. Add the garlic for 1 minute.",
+   "Pour in the broth and water, add the Italian seasoning and the remaining salt, and bring to a boil.",
+   "Stir in the orzo and simmer for 8 minutes, then add the meatballs and spinach and cook 2 minutes until the spinach wilts.",
+   "To freeze, cool the soup completely and ladle it into containers; the orzo will soften a little, so reheat gently and add a splash of water."
+  ]
+ },
+ {
+  "id": "slow-cooker-sausage-black-bean-stew",
+  "title": "Slow-Cooker Sausage & Black Bean Stew over Rice",
+  "summary": "Smoky sausage, black beans and peppers simmer all day while you're out. Spoon over fluffy rice when you get home.",
+  "cuisine": "american",
+  "diets": [
+   "dairyFree"
+  ],
+  "meal": "dinner",
+  "servings": 4,
+  "minutes": 300,
+  "equipment": [
+   "slowCooker",
+   "stovetop"
+  ],
+  "emoji": "🍛",
+  "tint": "clay",
+  "keepsDays": 4,
+  "tags": [
+   "slow-cooker",
+   "one-pot"
+  ],
+  "ingredients": [
+   "14 oz smoked sausage, sliced",
+   "3 (15 oz) cans black beans, drained",
+   "1 onion, diced",
+   "1 bell pepper, diced",
+   "4 cloves garlic, minced",
+   "1 (14.5 oz) can diced tomatoes",
+   "1 cup chicken broth",
+   "1 tbsp chili powder",
+   "2 tsp ground cumin",
+   "1 tsp paprika",
+   "1 tsp dried oregano",
+   "1 tsp salt",
+   "1 tbsp white vinegar",
+   "1 ½ cups long grain rice"
+  ],
+  "steps": [
+   "Put the sausage, beans, onion, bell pepper, garlic, tomatoes and broth in the slow cooker.",
+   "Stir in the chili powder, cumin, paprika, oregano and salt.",
+   "Cover and cook on low for 6 hours or on high for 3 to 4 hours, until the vegetables are very soft.",
+   "Mash a few spoonfuls of beans against the side of the pot and stir to thicken the stew.",
+   "Cook the rice according to the package directions while the stew finishes.",
+   "Stir the vinegar into the stew and spoon it over the rice."
+  ]
+ },
+ {
+  "id": "air-fryer-parmesan-pork-chops",
+  "title": "Air-Fryer Parmesan-Crusted Pork Chops with Green Beans",
+  "summary": "Juicy pork chops under a crunchy parmesan-breadcrumb crust, with green beans that cook in the same basket.",
+  "cuisine": "american",
+  "diets": [],
+  "meal": "dinner",
+  "servings": 4,
+  "minutes": 30,
+  "equipment": [
+   "airFryer"
+  ],
+  "emoji": "🍖",
+  "tint": "amber",
+  "keepsDays": 3,
+  "tags": [
+   "air-fryer",
+   "kid-friendly"
+  ],
+  "ingredients": [
+   "1 ½ lb pork chops",
+   "2 tbsp mustard",
+   "½ cup breadcrumbs",
+   "½ cup grated parmesan",
+   "1 tsp garlic powder",
+   "1 tsp paprika",
+   "1 tsp salt",
+   "½ tsp black pepper",
+   "1 lb green beans, trimmed",
+   "1 tbsp olive oil",
+   "1 lemon"
+  ],
+  "steps": [
+   "Heat the air fryer to 400°F (200°C) for 3 minutes.",
+   "Pat the pork chops dry and brush both sides with the mustard.",
+   "Mix the breadcrumbs, parmesan, garlic powder, paprika, half the salt and the pepper, then press the mixture firmly onto both sides of each chop.",
+   "Air-fry the chops in a single layer for 10 to 12 minutes, flipping halfway, until golden and the center reaches 145°F (63°C); work in batches if needed.",
+   "Toss the green beans with the oil and remaining salt, then air-fry them for 6 to 8 minutes at 400°F (200°C) until blistered and tender.",
+   "Rest the chops for 3 minutes and serve with the green beans and lemon wedges."
+  ]
+ }
+]
