@@ -1,0 +1,140 @@
+[
+ {
+  "id": "creamy-smoked-sausage-pasta-skillet",
+  "title": "Creamy Smoked Sausage Pasta Skillet",
+  "summary": "One pan, browned smoked sausage and bow-tie pasta cooked right in a tomatoey cream sauce with melted cheddar. Viral-easy and kid-approved.",
+  "cuisine": "american",
+  "diets": [],
+  "meal": "dinner",
+  "servings": 4,
+  "minutes": 30,
+  "equipment": [
+   "stovetop"
+  ],
+  "emoji": "🍝",
+  "tint": "tomato",
+  "keepsDays": 3,
+  "tags": [
+   "trending",
+   "one-pan",
+   "kid-friendly"
+  ],
+  "ingredients": [
+   "14 oz smoked sausage, sliced into coins",
+   "2 tbsp olive oil",
+   "1 onion, diced",
+   "3 cloves garlic, minced",
+   "1 tsp paprika",
+   "1 (14.5 oz) can diced tomatoes",
+   "2 cups chicken broth",
+   "½ cup heavy cream",
+   "12 oz bow-tie pasta",
+   "4 oz cheddar cheese, shredded",
+   "5 oz baby spinach",
+   "½ tsp salt",
+   "½ tsp black pepper"
+  ],
+  "steps": [
+   "Heat the oil in a large deep skillet over medium-high heat and brown the sausage coins 4 minutes, then lift them out onto a plate.",
+   "Cook the onion in the same skillet over medium heat for 4 minutes until soft, then stir in the garlic and paprika for 30 seconds.",
+   "Pour in the diced tomatoes and chicken broth, add the pasta, salt and pepper, and bring to a boil.",
+   "Cover and simmer over medium-low heat for 12 minutes, stirring now and then, until the pasta is tender and most of the liquid is absorbed.",
+   "Stir in the cream, sausage and spinach and cook 2 minutes until the spinach wilts.",
+   "Take the pan off the heat, stir in the cheddar until melted and let it sit 3 minutes to thicken before serving."
+  ]
+ },
+ {
+  "id": "garlic-parmesan-chicken-meatballs-lemon-rice",
+  "title": "Garlic Parmesan Chicken Meatballs with Lemon Rice & Broccoli",
+  "summary": "Tender oven-baked chicken meatballs loaded with garlic and parmesan over bright lemon rice with roasted broccoli. Cheap, high in protein and no frying.",
+  "cuisine": "italian",
+  "diets": [
+   "highProtein"
+  ],
+  "meal": "dinner",
+  "servings": 4,
+  "minutes": 40,
+  "equipment": [
+   "oven",
+   "stovetop"
+  ],
+  "emoji": "🍗",
+  "tint": "amber",
+  "keepsDays": 3,
+  "tags": [
+   "trending",
+   "sheet-pan",
+   "kid-friendly"
+  ],
+  "ingredients": [
+   "1 ½ lb ground chicken",
+   "½ cup breadcrumbs",
+   "2 oz grated parmesan",
+   "1 egg",
+   "4 cloves garlic, minced",
+   "1 tsp Italian seasoning",
+   "1 tsp salt",
+   "1 ½ cups long grain rice",
+   "3 cups water",
+   "1 lemon",
+   "1 tbsp butter",
+   "2 broccoli crowns, cut into florets",
+   "2 tbsp olive oil"
+  ],
+  "steps": [
+   "Heat the oven to 425°F (220°C) and line a sheet pan with foil.",
+   "Mix the chicken, breadcrumbs, parmesan, egg, garlic, Italian seasoning and ½ tsp of the salt in a bowl until just combined, then roll into 16 meatballs.",
+   "Toss the broccoli with the oil and a pinch of salt and spread it on one side of the pan, then add the meatballs to the other side.",
+   "Roast 18 to 20 minutes until the meatballs are cooked through and the broccoli edges are browned.",
+   "Meanwhile, bring the rice, water and remaining salt to a boil in a covered pot, then lower the heat and simmer 15 minutes until tender.",
+   "Fluff the rice with the butter, the zest and juice of the lemon, and serve topped with the meatballs and broccoli."
+  ]
+ },
+ {
+  "id": "lazy-chicken-enchilada-skillet",
+  "title": "Lazy Chicken Enchilada Skillet",
+  "summary": "All the flavor of enchiladas with no rolling: chicken, black beans and corn simmered in red sauce with torn tortillas and melted cheese.",
+  "cuisine": "mexican",
+  "diets": [
+   "highProtein"
+  ],
+  "meal": "dinner",
+  "servings": 4,
+  "minutes": 35,
+  "equipment": [
+   "stovetop",
+   "oven"
+  ],
+  "emoji": "🌮",
+  "tint": "clay",
+  "keepsDays": 3,
+  "tags": [
+   "trending",
+   "one-pan",
+   "kid-friendly"
+  ],
+  "ingredients": [
+   "1 lb chicken breast, cut into bite-size pieces",
+   "1 tbsp vegetable oil",
+   "1 onion, diced",
+   "1 tsp ground cumin",
+   "1 tsp chili powder",
+   "½ tsp salt",
+   "2 (10 oz) cans enchilada sauce",
+   "½ cup water",
+   "1 (15 oz) can black beans, drained",
+   "1 cup frozen corn",
+   "8 corn tortillas, torn into pieces",
+   "6 oz cheddar cheese, shredded",
+   "¼ cup chopped cilantro"
+  ],
+  "steps": [
+   "Heat the oven to 400°F (200°C).",
+   "Warm the oil in a large oven-safe skillet over medium-high heat and cook the chicken with the salt 5 minutes until just browned.",
+   "Add the onion, cumin and chili powder and cook 3 minutes, stirring, until the onion softens.",
+   "Stir in the enchilada sauce, water, beans and corn and bring to a simmer.",
+   "Fold in the torn tortillas so they are coated in sauce, then scatter the cheddar over the top.",
+   "Bake 12 minutes until the cheese is bubbling and the chicken is cooked through, then sprinkle with cilantro."
+  ]
+ }
+]

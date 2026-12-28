@@ -1,0 +1,59 @@
+[
+ {
+  "id": "nye-party-bites-2026-12-28",
+  "title": "🎆 New Year's Eve Party Bites",
+  "subtitle": "Hand-held, crowd-pleasing food for a budget countdown night.",
+  "until": "2027-01-04",
+  "recipes": [
+   "sheet-pan-grinder-sliders",
+   "crispy-oven-buffalo-wings-with-wedges",
+   "smash-burger-tacos",
+   "homemade-pizza",
+   "baked-chicken-taquitos-with-black-beans",
+   "bean-cheese-quesadillas",
+   "baked-falafel",
+   "lahm-bi-ajeen",
+   "smash-burgers-oven-fries",
+   "loaded-baked-potatoes"
+  ]
+ },
+ {
+  "id": "lucky-new-year-eats-2026-12-28",
+  "title": "🍀 Lucky New Year's Day Eats",
+  "subtitle": "Lentils, beans, greens and pork: the classic good-luck foods.",
+  "until": "2027-01-04",
+  "recipes": [
+   "lentil-bolognese",
+   "greek-lentil-soup",
+   "split-pea-soup",
+   "slow-cooker-pulled-pork",
+   "pork-carnitas",
+   "crispy-smashed-potatoes-garlicky-kale-white-beans",
+   "tuscan-white-bean-soup",
+   "mujaddara",
+   "smoky-red-beans-and-rice",
+   "slow-cooker-smoky-pinto-beans-ham-rice",
+   "big-batch-sausage-lentil-kale-soup",
+   "garlic-herb-pork-tenderloin-with-potatoes-green-beans"
+  ]
+ },
+ {
+  "id": "cozy-winter-pots-2026-12-28",
+  "title": "❄️ Cozy Winter Pots",
+  "subtitle": "Big, warming bowls for the coldest week of the year.",
+  "until": "2027-01-04",
+  "recipes": [
+   "slow-cooker-beef-stew",
+   "big-batch-white-bean-chicken-chili",
+   "beef-bean-chili",
+   "chicken-noodle-soup",
+   "creamy-potato-soup",
+   "harira",
+   "budget-pot-roast-garlic-mash",
+   "big-batch-unstuffed-cabbage-soup",
+   "slow-cooker-chicken-and-dumplings",
+   "shepherds-pie",
+   "coconut-red-lentil-spinach-soup"
+  ]
+ }
+]
