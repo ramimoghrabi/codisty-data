@@ -1,63 +1,59 @@
 [
  {
-  "id": "holiday-mornings-2026-12-21",
-  "title": "🎄 Holiday Morning Breakfasts",
-  "subtitle": "Cozy cinnamon-and-egg breakfasts for the days off.",
-  "until": "2026-12-28",
+  "id": "nye-easy-eats-2026-12-29",
+  "title": "🎉 New Year's Eve Easy Eats",
+  "subtitle": "Crowd-pleasing dishes for ringing in 2027 without a big bill",
+  "until": "2027-01-05",
   "recipes": [
-   "cinnamon-apple-dutch-baby",
-   "cinnamon-french-toast-sticks",
-   "cinnamon-apple-baked-oatmeal",
-   "pumpkin-pie-oatmeal",
-   "classic-pancakes",
-   "breakfast-burritos",
-   "egg-muffins",
-   "hash-brown-crust-veggie-quiche",
-   "sausage-gravy-biscuit-bake",
-   "ham-cheese-egg-toast-cups",
-   "cheesy-potato-egg-breakfast-skillet",
-   "cinnamon-raisin-rice-pudding-bowls"
-  ]
- },
- {
-  "id": "fast-weeknights-2026-12-21",
-  "title": "⏱️ 20-Minute Dinners",
-  "subtitle": "Fast dinners for the busy week between holidays.",
-  "until": "2026-12-28",
-  "recipes": [
-   "sloppy-joes",
-   "tuna-melts",
-   "aglio-e-olio",
-   "egg-fried-rice",
-   "upgraded-ramen",
-   "thai-basil-chicken",
-   "chicken-lettuce-wraps",
-   "bean-cheese-quesadillas",
-   "black-bean-tacos",
-   "huevos-rancheros",
-   "garlic-shrimp-orzo-spinach-feta",
-   "anda-bhurji",
-   "quick-coconut-shrimp-curry"
-  ]
- },
- {
-  "id": "viral-dinners-2026-12-21",
-  "title": "🔥 Viral Dinners, Budget Style",
-  "subtitle": "Internet-famous dinners made for a family budget.",
-  "until": "2026-12-28",
-  "recipes": [
-   "bang-bang-salmon-bites-rice-bowls",
-   "one-pan-chicken-broccoli-lasagne-skillet",
+   "crispy-oven-buffalo-wings-with-wedges",
+   "sheet-pan-grinder-sliders",
+   "homemade-pizza",
    "baked-feta-pasta",
-   "hot-honey-feta-chicken-skillet",
-   "melting-cabbage-kielbasa-garlic-cream",
+   "loaded-baked-potatoes",
    "smash-burger-tacos",
-   "marry-me-chicken-pasta",
-   "million-dollar-spaghetti-bake",
-   "cottage-cheese-alfredo-chicken-pasta",
-   "stick-of-butter-chicken-and-rice",
-   "ramen-lasagna-skillet",
-   "crunchy-cheeseburger-rice-bowls"
+   "lahm-bi-ajeen",
+   "fatayer-bi-sabanekh",
+   "cheesy-beef-taco-pasta",
+   "ijjeh-lebanese-herb-feta-egg-fritters"
+  ]
+ },
+ {
+  "id": "winter-warmers-2026-12-29",
+  "title": "🍲 Winter Warmers",
+  "subtitle": "Big pots of soup and stew for the coldest days of the year",
+  "until": "2027-01-05",
+  "recipes": [
+   "bessara-egyptian-fava-soup",
+   "harira",
+   "shorbat-adas",
+   "greek-lentil-soup",
+   "chicken-noodle-soup",
+   "creamy-potato-soup",
+   "tuscan-white-bean-soup",
+   "lasagna-soup",
+   "coconut-red-lentil-spinach-soup",
+   "big-batch-sausage-potato-kale-soup",
+   "lablabi",
+   "avgolemono-chicken-orzo-soup"
+  ]
+ },
+ {
+  "id": "new-year-fresh-start-2026-12-29",
+  "title": "🥦 New Year Fresh Start",
+  "subtitle": "Veggie-forward, protein-packed dinners for a budget-friendly January",
+  "until": "2027-01-05",
+  "recipes": [
+   "spiced-tofu-chickpea-shawarma-pitas",
+   "mujaddara",
+   "koshari",
+   "chana-masala",
+   "red-lentil-dal",
+   "smoky-sweet-potato-black-bean-chili",
+   "spanakorizo-greek-spinach-lemon-rice",
+   "lemon-potato-chickpea-tray-bake",
+   "fasolia-bi-zeit",
+   "msaqaa-eggplant-chickpea-stew",
+   "crispy-tofu-egg-rice-bowls"
   ]
  }
 ]
