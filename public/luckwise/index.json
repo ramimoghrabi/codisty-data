@@ -1,0 +1,57 @@
+{
+ "updated": "2026-12-29T20:17:11Z",
+ "games": [
+  {
+   "id": "de-6aus49",
+   "name": "Lotto 6aus49",
+   "draws": 5076,
+   "latest": "2026-12-26",
+   "updated": "2026-12-29T20:17:11Z"
+  },
+  {
+   "id": "eu-eurojackpot",
+   "name": "Eurojackpot",
+   "draws": 1019,
+   "latest": "2026-12-25",
+   "updated": "2026-12-29T20:17:11Z",
+   "attribution": "Eurojackpot history: lotto-predictions.com (CC BY 4.0)"
+  },
+  {
+   "id": "eu-euromillions",
+   "name": "EuroMillions",
+   "draws": 2004,
+   "latest": "2026-12-25",
+   "updated": "2026-12-29T20:17:11Z"
+  },
+  {
+   "id": "it-superenalotto",
+   "name": "SuperEnalotto",
+   "draws": 4325,
+   "latest": "2026-12-24",
+   "updated": "2026-12-29T20:17:11Z",
+   "attribution": "SuperEnalotto history: La Scimmia Vince, Federico Di Luca (CC BY 4.0)"
+  },
+  {
+   "id": "uk-lotto",
+   "name": "UK Lotto",
+   "draws": 3294,
+   "latest": "2026-12-26",
+   "updated": "2026-12-29T20:17:11Z",
+   "attribution": "UK Lotto history: lotto-predictions.com (CC BY 4.0)"
+  },
+  {
+   "id": "us-megamillions",
+   "name": "Mega Millions",
+   "draws": 2569,
+   "latest": "2026-12-25",
+   "updated": "2026-12-29T20:17:11Z"
+  },
+  {
+   "id": "us-powerball",
+   "name": "Powerball",
+   "draws": 2044,
+   "latest": "2026-12-28",
+   "updated": "2026-12-29T20:17:11Z"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+# Luckwise: lottery results. Every 3 hours, fetch every game's history,
+# publish only the games that changed, and deploy if anything did.
+name: Luckwise results
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch results
+        run: python luckwise/build.py --out public/luckwise || touch "$RUNNER_TEMP/source-failed"
+      - name: Commit
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/luckwise
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "Luckwise results $(date -u +%FT%H:%MZ)"
+            git pull --rebase -q && git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Report a broken source
+        run: |
+          if [ -f "$RUNNER_TEMP/source-failed" ]; then
+            echo "::error::A results source failed; its previous file was kept. See the Fetch results step."
+            exit 1
+          fi
+
+  deploy:
+    needs: update
+    if: always() && needs.update.outputs.changed == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy.yml
