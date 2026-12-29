@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:17:11Z",
+ "updated": "2026-12-29T23:15:42Z",
  "games": [
   {
    "id": "de-6aus49",
@@ -30,6 +30,14 @@
    "latest": "2026-12-24",
    "updated": "2026-12-29T20:17:11Z",
    "attribution": "SuperEnalotto history: La Scimmia Vince, Federico Di Luca (CC BY 4.0)"
+  },
+  {
+   "id": "lb-loto",
+   "name": "Loto Libanais",
+   "draws": 2479,
+   "latest": "2026-12-28",
+   "updated": "2026-12-29T23:15:42Z",
+   "attribution": "Loto Libanais results: La Libanaise des Jeux (lldj.com)"
   },
   {
    "id": "uk-lotto",

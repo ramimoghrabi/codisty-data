@@ -12,6 +12,7 @@ Standard library only, so it runs anywhere (GitHub Actions, the server).
 Usage:  python3 luckwise/build.py [--out DIR] [--only GAME_ID]
 """
 import argparse
+import ssl
 import csv
 import io
 import json
@@ -22,9 +23,17 @@ from datetime import date, datetime, timezone
 UA = {"User-Agent": "Luckwise-results-pipeline/1.0"}
 
 
+# Use certifi's CA list when present (the python.org macOS build ships without
+# system roots); GitHub's runners fall back to the system store.
+try:
+    import certifi
+    SSL_CTX = ssl.create_default_context(cafile=certifi.where())
+except ImportError:
+    SSL_CTX = ssl.create_default_context()
+
 def fetch(url):
     req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=60) as r:
+    with urllib.request.urlopen(req, timeout=60, context=SSL_CTX) as r:
         return r.read().decode("utf-8")
 
 
@@ -73,6 +82,12 @@ GAMES = {
         "name": "SuperEnalotto",
         "eras": [("1997-12-03", "2009-06-30", 6, 90, 0, 0), ("2009-07-01", None, 6, 90, 1, 90)],
         "attribution": "SuperEnalotto history: La Scimmia Vince, Federico Di Luca (CC BY 4.0)",
+    },
+    # Loto Libanais: 6/42 plus a complementary ball from the remaining balls.
+    "lb-loto": {
+        "name": "Loto Libanais",
+        "eras": [("2002-09-12", None, 6, 42, 1, 42)],
+        "attribution": "Loto Libanais results: La Libanaise des Jeux (lldj.com)",
     },
 }
 
@@ -136,7 +151,98 @@ def superenalotto():
     return draws
 
 
+OUT = "out"
+LLDJ = "https://www.lldj.com/en/LatestResults/Loto?draw={}"
+
+
+def lldj_draw(n):
+    """One Loto draw page -> (date, main, [bonus]) or None if it doesn't exist yet."""
+    import re
+    import time
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(LLDJ.format(n), headers={"User-Agent": "Mozilla/5.0 (Luckwise results)"})
+            with urllib.request.urlopen(req, timeout=40, context=SSL_CTX) as r:
+                html = r.read().decode("utf-8", "ignore")
+            break
+        except Exception:
+            if attempt == 2:
+                raise
+            time.sleep(2 + attempt * 3)
+    m = re.search(r"Draw\s+%d\s+On\s+(\d{2})/(\d{2})/(\d{4})" % n, html)
+    if not m:
+        return None
+    day = f"{m.group(3)}-{m.group(2)}-{m.group(1)}"
+    block = html[m.end():m.end() + 3000]
+    balls = re.findall(r'<li class="(ball[^"]*)">\s*(\d+)\s*</li>', block)
+    main = [int(v) for cls, v in balls if "extraball" not in cls]
+    bonus = [int(v) for cls, v in balls if "extraball" in cls]
+    return (day, main, bonus)
+
+
+def fix_lldj_dates(draws):
+    """A few LLDJ pages carry a mistyped date (day and month swapped, or a
+    plain typo). Draw numbers are the true order, so a date that breaks the
+    order while its two neighbours agree is repaired: first by swapping day
+    and month, otherwise by moving it to the first Monday or Thursday after
+    the previous draw."""
+    from datetime import timedelta
+    out = list(draws)
+    for i in range(1, len(out)):
+        prev = d(out[i - 1][0])
+        cur = d(out[i][0])
+        nxt = d(out[i + 1][0]) if i + 1 < len(out) else None
+        if prev < cur and (nxt is None or cur < nxt):
+            continue
+        if nxt is not None and not prev < nxt:
+            continue  # neighbours disagree too; the next step decides
+        fixed = None
+        try:
+            sw = cur.replace(month=cur.day, day=cur.month)
+            if prev < sw and (nxt is None or sw < nxt):
+                fixed = sw
+        except ValueError:
+            pass
+        if fixed is None:
+            day = prev + timedelta(days=1)
+            while day.weekday() not in (0, 3):
+                day += timedelta(days=1)
+            fixed = day if nxt is None or day < nxt else prev + timedelta(days=1)
+        print(f"   lb-loto draw {i + 1}: date {cur} out of order, set to {fixed}", file=sys.stderr)
+        out[i] = (fixed.isoformat(), out[i][1], out[i][2])
+    return out
+
+
+def lldj():
+    """Incremental: keeps every draw fetched so far and only asks LLDJ for new ones."""
+    import os
+    from concurrent.futures import ThreadPoolExecutor
+    state_path = os.path.join(OUT, "lb-loto.state.json")
+    data_path = os.path.join(OUT, "lb-loto.json")
+    last = json.load(open(state_path))["last"] if os.path.exists(state_path) else 0
+    draws = [tuple(r[:3]) for r in json.load(open(data_path))["draws"]] if os.path.exists(data_path) and last else []
+    n = last + 1
+    while True:
+        batch = list(range(n, n + 24))
+        with ThreadPoolExecutor(4) as pool:
+            got = list(pool.map(lldj_draw, batch))
+        new = 0
+        for num, row in zip(batch, got):
+            if row is None:
+                break
+            draws.append(row)
+            last = num
+            new += 1
+        if new < len(batch):
+            break
+        n += len(batch)
+    draws = fix_lldj_dates(draws)
+    json.dump({"last": last}, open(state_path, "w"))
+    return draws
+
+
 SOURCES = {
+    "lb-loto": lldj,
     "uk-lotto": uk_lotto,
     "eu-eurojackpot": eurojackpot,
     "it-superenalotto": superenalotto,
@@ -192,6 +298,8 @@ def main():
     args = ap.parse_args()
 
     import os
+    global OUT
+    OUT = args.out
     os.makedirs(args.out, exist_ok=True)
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     index_path = os.path.join(args.out, "index.json")
