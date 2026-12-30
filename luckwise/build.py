@@ -16,6 +16,7 @@ import ssl
 import csv
 import io
 import json
+import os
 import sys
 import urllib.request
 from datetime import date, datetime, timezone
@@ -42,53 +43,16 @@ def d(s):
     return date.fromisoformat(s)
 
 
+# The catalogue lives in games.json (published to the app inside index.json).
+_CATALOG = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "games.json")))
+SPECS = {g["id"]: g for g in _CATALOG["games"]}
 GAMES = {
-    "us-powerball": {
-        "name": "Powerball",
-        "eras": [("2009-01-07", "2012-01-14", 5, 59, 1, 39), ("2012-01-15", "2015-10-06", 5, 59, 1, 35), ("2015-10-07", None, 5, 69, 1, 26)],
-    },
-    "us-megamillions": {
-        "name": "Mega Millions",
-        "eras": [("2002-05-15", "2005-06-21", 5, 52, 1, 52), ("2005-06-22", "2013-10-18", 5, 56, 1, 46),
-                 ("2013-10-19", "2017-10-27", 5, 75, 1, 15), ("2017-10-28", "2025-04-07", 5, 70, 1, 25),
-                 ("2025-04-08", None, 5, 70, 1, 24)],
-    },
-    "eu-euromillions": {
-        "name": "EuroMillions",
-        "eras": [("2004-02-13", "2011-05-09", 5, 50, 2, 9), ("2011-05-10", "2016-09-23", 5, 50, 2, 11), ("2016-09-24", None, 5, 50, 2, 12)],
-    },
-    "de-6aus49": {
-        "name": "Lotto 6aus49",
-        "eras": [("1955-10-09", None, 6, 49, 0, 0)],
-    },
-    # UK bonus ball comes from the main pool and isn't picked: kept in the
-    # data (bk=1, bn=main max) but the app treats it as not picked.
-    "uk-lotto": {
-        "name": "UK Lotto",
-        "eras": [("1994-11-19", "2015-10-09", 6, 49, 1, 49), ("2015-10-10", "2026-06-09", 6, 59, 1, 59),
-                 ("2026-06-10", None, 6, 59, 1, 59)],
-        "attribution": "UK Lotto history: lotto-predictions.com (CC BY 4.0)",
-    },
-    "eu-eurojackpot": {
-        "name": "Eurojackpot",
-        "eras": [("2012-03-23", "2014-10-09", 5, 50, 2, 8), ("2014-10-10", "2022-03-24", 5, 50, 2, 10),
-                 ("2022-03-25", None, 5, 50, 2, 12)],
-        "attribution": "Eurojackpot history: lotto-predictions.com (CC BY 4.0)",
-    },
-    # Before July 2009 the six numbers came from six Lotto wheels, not one
-    # urn, so that era is kept separate. SuperStar (picked, 1–90) is the
-    # bonus from July 2009; the Jolly (from the main pool) isn't stored.
-    "it-superenalotto": {
-        "name": "SuperEnalotto",
-        "eras": [("1997-12-03", "2009-06-30", 6, 90, 0, 0), ("2009-07-01", None, 6, 90, 1, 90)],
-        "attribution": "SuperEnalotto history: La Scimmia Vince, Federico Di Luca (CC BY 4.0)",
-    },
-    # Loto Libanais: 6/42 plus a complementary ball from the remaining balls.
-    "lb-loto": {
-        "name": "Loto Libanais",
-        "eras": [("2002-09-12", None, 6, 42, 1, 42)],
-        "attribution": "Loto Libanais results: La Libanaise des Jeux (lldj.com)",
-    },
+    gid: {
+        "name": g["name"],
+        "eras": [(e["from"], e.get("to"), e["k"], e["n"], e.get("bk", 0), e.get("bn", 0)) for e in g["eras"]],
+        **({"attribution": g["attribution"]} if g.get("attribution") else {}),
+    }
+    for gid, g in SPECS.items()
 }
 
 
@@ -149,6 +113,68 @@ def superenalotto():
         bonus = [int(star)] if star and day >= "2009-07-01" else []
         draws.append((day, main, bonus))
     return draws
+
+
+def ny_cols(dataset, main_col="winning_numbers", bonus_col=None, k=None):
+    """A data.ny.gov game read by column name (main numbers, optional bonus column)."""
+    text = fetch(f"https://data.ny.gov/resource/{dataset}.csv?$limit=50000&$order=draw_date")
+    draws = []
+    for row in csv.DictReader(io.StringIO(text)):
+        if not row.get(main_col, "").strip():
+            continue
+        nums = [int(x) for x in row[main_col].split()]
+        main = nums[:k] if k else nums
+        bonus = [int(row[bonus_col])] if bonus_col and row.get(bonus_col, "").strip() else []
+        draws.append((row["draw_date"][:10], main, bonus))
+    return draws
+
+
+def ny_take5():
+    """Take 5: an evening draw since 1992 and a midday draw since July 2021 (midday is round 1 when both exist)."""
+    text = fetch("https://data.ny.gov/resource/dg63-4siq.csv?$limit=50000&$order=draw_date")
+    draws = []
+    for row in csv.DictReader(io.StringIO(text)):
+        day = row["draw_date"][:10]
+        mid = row.get("midday_winning_numbers", "").strip()
+        eve = row.get("evening_winning_numbers", "").strip()
+        if mid:
+            draws.append((day, [int(x) for x in mid.split()], [], 1))
+        if eve:
+            draws.append((day, [int(x) for x in eve.split()], [], 2 if mid else 1))
+    return draws
+
+
+VALORFINAL = "https://valorfinal.com.br/data/{}-historico.json"
+
+
+def valorfinal(game, extra=None):
+    """Brazil (Caixa) results from ValorFinal, CC BY 4.0. extra: 'bonus' (a list of numbers),
+    'month' (one number), 'second' (Dupla Sena's second draw, as round 2), or None."""
+    data = json.loads(fetch(VALORFINAL.format(game)))
+    draws = []
+    for c in data["concursos"]:
+        day, main = c[1], c[2]
+        rest = c[3] if len(c) > 3 else None
+        if extra == "bonus":
+            draws.append((day, main, list(rest or [])))
+        elif extra == "month":
+            draws.append((day, main, [int(rest)] if rest is not None else []))
+        elif extra == "second":
+            draws.append((day, main, [], 1))
+            if rest:
+                draws.append((day, list(rest), [], 2))
+        else:
+            draws.append((day, main, []))
+    # Special draws (e.g. Quina de São João) can share a date with a regular
+    # draw: number those as extra rounds instead of dropping them.
+    seen, out = {}, []
+    for row in draws:
+        day, rnd = row[0], (row[3] if len(row) > 3 else 1)
+        while (day, rnd) in seen:
+            rnd += 1
+        seen[(day, rnd)] = True
+        out.append((row[0], row[1], row[2], rnd))
+    return out
 
 
 OUT = "out"
@@ -251,6 +277,16 @@ SOURCES = {
     "eu-euromillions": lambda: lotto_archive("eu/euromillions", ["n1", "n2", "n3", "n4", "n5"], ["s1", "s2"]),
     # Superzahl isn't a picked bonus ball; keep main numbers only.
     "de-6aus49": lambda: lotto_archive("de/lotto_6aus49", ["n1", "n2", "n3", "n4", "n5", "n6"], []),
+    "us-millionaire": lambda: ny_cols("a4w9-a3tp", bonus_col="mill_ball"),
+    "us-ny-lotto": lambda: ny_cols("6nbc-h7bj", bonus_col="bonus", k=6),
+    "us-ny-take5": ny_take5,
+    "br-megasena": lambda: valorfinal("megasena"),
+    "br-lotofacil": lambda: valorfinal("lotofacil"),
+    "br-quina": lambda: valorfinal("quina"),
+    "br-duplasena": lambda: valorfinal("duplasena", "second"),
+    "br-maismilionaria": lambda: valorfinal("maismilionaria", "bonus"),
+    "br-diadesorte": lambda: valorfinal("diadesorte", "month"),
+    "br-timemania": lambda: valorfinal("timemania"),
 }
 
 
@@ -338,11 +374,18 @@ def main():
             json.dump({"id": game, "updated": now, "draws": draws}, f, separators=(",", ":"))
         by_id[game] = {"id": game, "name": GAMES[game]["name"], "draws": len(draws), "latest": draws[-1][0], "updated": now,
                        **({"attribution": GAMES[game]["attribution"]} if "attribution" in GAMES[game] else {})}
+        by_id[game]["spec"] = SPECS[game]
         changed = True
         print(f"ok {game}: {len(draws)} draws, {draws[0][0]} → {draws[-1][0]}")
 
+    # Keep every published game's spec in step with games.json, so colour,
+    # schedule or rule fixes reach the app without new draws.
+    for gid, entry in by_id.items():
+        if gid in SPECS and entry.get("spec") != SPECS[gid]:
+            entry["spec"] = SPECS[gid]
+            changed = True
     if changed or not os.path.exists(index_path):
-        index = {"updated": now, "games": sorted(by_id.values(), key=lambda g: g["id"])}
+        index = {"updated": now, "catalog": _CATALOG.get("version", 1), "games": sorted(by_id.values(), key=lambda g: g["id"])}
         json.dump(index, open(index_path, "w"), indent=1)
     sys.exit(1 if failed else 0)
 
