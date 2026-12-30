@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:04:35Z",
+ "updated": "2026-12-30T10:57:52Z",
  "catalog": 2,
  "games": [
   {
@@ -451,9 +451,9 @@
   {
    "id": "eu-eurojackpot",
    "name": "Eurojackpot",
-   "draws": 1019,
-   "latest": "2026-12-25",
-   "updated": "2026-12-29T20:17:11Z",
+   "draws": 1020,
+   "latest": "2026-12-29",
+   "updated": "2026-12-30T10:57:52Z",
    "attribution": "Eurojackpot history: lotto-predictions.com (CC BY 4.0)",
    "spec": {
     "id": "eu-eurojackpot",
@@ -848,9 +848,9 @@
   {
    "id": "us-megamillions",
    "name": "Mega Millions",
-   "draws": 2569,
-   "latest": "2026-12-25",
-   "updated": "2026-12-29T20:17:11Z",
+   "draws": 2570,
+   "latest": "2026-12-29",
+   "updated": "2026-12-30T10:57:52Z",
    "spec": {
     "id": "us-megamillions",
     "name": "Mega Millions",
@@ -941,9 +941,9 @@
   {
    "id": "us-millionaire",
    "name": "Millionaire for Life",
-   "draws": 310,
-   "latest": "2026-12-28",
-   "updated": "2026-12-30T04:04:35Z",
+   "draws": 311,
+   "latest": "2026-12-29",
+   "updated": "2026-12-30T10:57:52Z",
    "attribution": "New York results: New York State Gaming Commission, via data.ny.gov (OPEN-NY terms)",
    "spec": {
     "id": "us-millionaire",
@@ -1059,9 +1059,9 @@
   {
    "id": "us-ny-take5",
    "name": "Take 5",
-   "draws": 12816,
-   "latest": "2026-12-28",
-   "updated": "2026-12-30T04:04:35Z",
+   "draws": 12818,
+   "latest": "2026-12-29",
+   "updated": "2026-12-30T10:57:52Z",
    "attribution": "New York results: New York State Gaming Commission, via data.ny.gov (OPEN-NY terms)",
    "spec": {
     "id": "us-ny-take5",
