@@ -391,6 +391,47 @@ def main():
     sys.exit(1 if failed else 0)
 
 
+# Official LBP rate (Banque du Liban, unchanged since Feb 2024). Shown as an
+# approximate dollar value next to the Loto Libanais jackpot.
+LBP_PER_USD = 89500
+
+
+def jackpots():
+    """Next-draw jackpots we can show, by game id. Each source is optional: a
+    failure just leaves that game without a figure this run."""
+    out = {
+        # Fixed top prize: $1 million a year for life (cash option $18 million).
+        "us-millionaire": {"kind": "annuity", "amount": 1000000, "per": "year", "cash": 18000000, "currency": "USD"},
+        # Take 5's top prize is shared among winners (pari-mutuel): no advertised jackpot.
+        "us-ny-take5": {"kind": "parimutuel", "currency": "USD"},
+    }
+    try:
+        from zoneinfo import ZoneInfo
+        ny = json.loads(fetch("https://nylottery.ny.gov/nyl-api/games/all/draws"))["data"]
+        for game, key in (("us-powerball", "powerball"), ("us-megamillions", "megamillions"), ("us-ny-lotto", "lotto")):
+            draw = ny[key]["draws"][0]
+            amount = draw.get("estimatedJackpot")
+            if not amount:
+                continue
+            cash = (draw.get("jackpots") or [{}])[0].get("cashAmount")
+            day = datetime.fromtimestamp(draw["drawTime"] / 1000, ZoneInfo("America/New_York")).strftime("%Y-%m-%d")
+            out[game] = {"kind": "estimated", "amount": int(amount), "currency": "USD", "draw": day,
+                         **({"cash": int(cash)} if cash else {})}
+    except Exception as e:
+        print(f"-- jackpots: New York feed failed: {e}", file=sys.stderr)
+    try:
+        import re
+        html = fetch("https://www.lldj.com/en/")
+        m = re.search(r'Next Loto Estimated Jackpot</span>\s*<span class="jackpot">\s*LBP\s*([\d,]+)', html)
+        if m:
+            lbp = int(m.group(1).replace(",", ""))
+            out["lb-loto"] = {"kind": "estimated", "amount": lbp, "currency": "LBP",
+                              "usd": round(lbp / LBP_PER_USD), "rate": LBP_PER_USD}
+    except Exception as e:
+        print(f"-- jackpots: LLDJ failed: {e}", file=sys.stderr)
+    return out
+
+
 def write_latest(out, by_id, now):
     """latest.json: every game's draws on its latest date (a few KB), for the
     Home Screen widgets and the result alerts. Rewritten only when it changes."""
@@ -414,6 +455,16 @@ def write_latest(out, by_id, now):
             old = json.load(open(path)).get("games")
         except ValueError:
             pass
+    jp = jackpots()
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    for gid, g in games.items():
+        if gid in jp:
+            g["jackpot"] = jp[gid]
+        else:
+            # a source that failed this run: keep its last figure while that draw is still ahead
+            prev = ((old or {}).get(gid) or {}).get("jackpot")
+            if prev and prev.get("draw", "") >= today:
+                g["jackpot"] = prev
     if old != games:
         json.dump({"updated": now, "games": games}, open(path, "w"), separators=(",", ":"))
 
