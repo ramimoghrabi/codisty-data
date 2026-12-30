@@ -387,7 +387,35 @@ def main():
     if changed or not os.path.exists(index_path):
         index = {"updated": now, "catalog": _CATALOG.get("version", 1), "games": sorted(by_id.values(), key=lambda g: g["id"])}
         json.dump(index, open(index_path, "w"), indent=1)
+    write_latest(args.out, by_id, now)
     sys.exit(1 if failed else 0)
+
+
+def write_latest(out, by_id, now):
+    """latest.json: every game's draws on its latest date (a few KB), for the
+    Home Screen widgets and the result alerts. Rewritten only when it changes."""
+    import os
+    path = os.path.join(out, "latest.json")
+    games = {}
+    for gid in sorted(by_id):
+        try:
+            draws = json.load(open(os.path.join(out, f"{gid}.json")))["draws"]
+        except (OSError, ValueError, KeyError):
+            continue
+        if not draws:
+            continue
+        day = draws[-1][0]
+        rounds = [{"main": dr[1], "bonus": dr[2] if len(dr) > 2 else [], **({"round": dr[3]} if len(dr) > 3 else {})}
+                  for dr in draws if dr[0] == day]
+        games[gid] = {"date": day, "draws": rounds}
+    old = None
+    if os.path.exists(path):
+        try:
+            old = json.load(open(path)).get("games")
+        except ValueError:
+            pass
+    if old != games:
+        json.dump({"updated": now, "games": games}, open(path, "w"), separators=(",", ":"))
 
 
 if __name__ == "__main__":

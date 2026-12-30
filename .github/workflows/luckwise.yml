@@ -53,3 +53,19 @@ jobs:
       pages: write
       id-token: write
     uses: ./.github/workflows/deploy.yml
+
+  notify:
+    # "Results are in" pushes, only once the new files are live on data.codisty.com.
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Send result alerts
+        env:
+          LUCKWISE_HUB_SECRET: ${{ secrets.LUCKWISE_HUB_SECRET }}
+        run: python luckwise/notify.py public/luckwise
