@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:15:42Z",
+ "updated": "2026-12-30T01:58:27Z",
  "games": [
   {
    "id": "de-6aus49",
@@ -26,9 +26,9 @@
   {
    "id": "it-superenalotto",
    "name": "SuperEnalotto",
-   "draws": 4325,
-   "latest": "2026-12-24",
-   "updated": "2026-12-29T20:17:11Z",
+   "draws": 4327,
+   "latest": "2026-12-29",
+   "updated": "2026-12-30T01:58:27Z",
    "attribution": "SuperEnalotto history: La Scimmia Vince, Federico Di Luca (CC BY 4.0)"
   },
   {
