@@ -1,12 +1,452 @@
 {
- "updated": "2026-12-30T01:58:27Z",
+ "updated": "2026-12-30T04:04:35Z",
+ "catalog": 2,
  "games": [
+  {
+   "id": "br-diadesorte",
+   "name": "Dia de Sorte",
+   "draws": 1384,
+   "latest": "2026-12-29",
+   "updated": "2026-12-30T04:04:35Z",
+   "attribution": "Brazil results: ValorFinal (valorfinal.com.br), CC BY 4.0",
+   "spec": {
+    "id": "br-diadesorte",
+    "name": "Dia de Sorte",
+    "country": "BR",
+    "currency": "BRL",
+    "eras": [
+     {
+      "from": "2018-05-01",
+      "to": null,
+      "k": 7,
+      "n": 31,
+      "bk": 1,
+      "bn": 12
+     }
+    ],
+    "schedule": {
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "time": "21:00",
+     "tz": {
+      "utc": -3,
+      "dst": "none"
+     },
+     "dayTimes": {
+      "7": "11:00"
+     }
+    },
+    "look": {
+     "primary": "#E0962B",
+     "secondary": "#3EC5FF",
+     "bonus": "#7A4B12"
+    },
+    "balls": {
+     "gloss": 0.7,
+     "disc": true,
+     "main": [
+      {
+       "to": 999,
+       "body": "#CB852B"
+      }
+     ],
+     "bonus": [
+      {
+       "to": 999,
+       "body": "#7A4B12"
+      }
+     ]
+    },
+    "attribution": "Brazil results: ValorFinal (valorfinal.com.br), CC BY 4.0",
+    "bonusName": "Lucky month"
+   }
+  },
+  {
+   "id": "br-duplasena",
+   "name": "Dupla Sena",
+   "draws": 6098,
+   "latest": "2026-12-28",
+   "updated": "2026-12-30T04:04:35Z",
+   "attribution": "Brazil results: ValorFinal (valorfinal.com.br), CC BY 4.0",
+   "spec": {
+    "id": "br-duplasena",
+    "name": "Dupla Sena",
+    "country": "BR",
+    "currency": "BRL",
+    "eras": [
+     {
+      "from": "2001-11-01",
+      "to": null,
+      "k": 6,
+      "n": 50
+     }
+    ],
+    "schedule": {
+     "days": [
+      1,
+      3,
+      5
+     ],
+     "time": "21:00",
+     "tz": {
+      "utc": -3,
+      "dst": "none"
+     }
+    },
+    "look": {
+     "primary": "#E0364A",
+     "secondary": "#3EC5FF",
+     "bonus": "#E0364A"
+    },
+    "balls": {
+     "gloss": 0.7,
+     "disc": true,
+     "main": [
+      {
+       "to": 999,
+       "body": "#A61324"
+      }
+     ]
+    },
+    "attribution": "Brazil results: ValorFinal (valorfinal.com.br), CC BY 4.0"
+   }
+  },
+  {
+   "id": "br-lotofacil",
+   "name": "Lotof\u00e1cil",
+   "draws": 3866,
+   "latest": "2026-12-29",
+   "updated": "2026-12-30T04:04:35Z",
+   "attribution": "Brazil results: ValorFinal (valorfinal.com.br), CC BY 4.0",
+   "spec": {
+    "id": "br-lotofacil",
+    "name": "Lotof\u00e1cil",
+    "country": "BR",
+    "currency": "BRL",
+    "eras": [
+     {
+      "from": "2003-09-01",
+      "to": null,
+      "k": 15,
+      "n": 25
+     }
+    ],
+    "schedule": {
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "time": "21:00",
+     "tz": {
+      "utc": -3,
+      "dst": "none"
+     },
+     "dayTimes": {
+      "7": "11:00"
+     }
+    },
+    "look": {
+     "primary": "#B23CC2",
+     "secondary": "#3EC5FF",
+     "bonus": "#B23CC2"
+    },
+    "balls": {
+     "gloss": 0.7,
+     "disc": true,
+     "main": [
+      {
+       "to": 999,
+       "body": "#930089"
+      }
+     ]
+    },
+    "attribution": "Brazil results: ValorFinal (valorfinal.com.br), CC BY 4.0"
+   }
+  },
+  {
+   "id": "br-maismilionaria",
+   "name": "+Milion\u00e1ria",
+   "draws": 419,
+   "latest": "2026-12-27",
+   "updated": "2026-12-30T04:04:35Z",
+   "attribution": "Brazil results: ValorFinal (valorfinal.com.br), CC BY 4.0",
+   "spec": {
+    "id": "br-maismilionaria",
+    "name": "+Milion\u00e1ria",
+    "country": "BR",
+    "currency": "BRL",
+    "eras": [
+     {
+      "from": "2022-05-01",
+      "to": null,
+      "k": 6,
+      "n": 50,
+      "bk": 2,
+      "bn": 6
+     }
+    ],
+    "schedule": {
+     "days": [
+      3,
+      5,
+      7
+     ],
+     "time": "21:00",
+     "tz": {
+      "utc": -3,
+      "dst": "none"
+     },
+     "dayTimes": {
+      "7": "11:00"
+     }
+    },
+    "look": {
+     "primary": "#4F57D9",
+     "secondary": "#F2C230",
+     "bonus": "#E0A526"
+    },
+    "balls": {
+     "gloss": 0.7,
+     "disc": true,
+     "main": [
+      {
+       "to": 999,
+       "body": "#2E3078"
+      }
+     ],
+     "bonus": [
+      {
+       "to": 999,
+       "body": "#E0A526"
+      }
+     ]
+    },
+    "attribution": "Brazil results: ValorFinal (valorfinal.com.br), CC BY 4.0",
+    "bonusName": "Trevos"
+   }
+  },
+  {
+   "id": "br-megasena",
+   "name": "Mega-Sena",
+   "draws": 3099,
+   "latest": "2026-12-15",
+   "updated": "2026-12-30T04:04:35Z",
+   "attribution": "Brazil results: ValorFinal (valorfinal.com.br), CC BY 4.0",
+   "spec": {
+    "id": "br-megasena",
+    "name": "Mega-Sena",
+    "country": "BR",
+    "currency": "BRL",
+    "eras": [
+     {
+      "from": "1996-03-01",
+      "to": null,
+      "k": 6,
+      "n": 60
+     }
+    ],
+    "schedule": {
+     "days": [
+      2,
+      4,
+      7
+     ],
+     "time": "21:00",
+     "tz": {
+      "utc": -3,
+      "dst": "none"
+     },
+     "dayTimes": {
+      "7": "11:00"
+     }
+    },
+    "look": {
+     "primary": "#20A86B",
+     "secondary": "#F2C230",
+     "bonus": "#20A86B"
+    },
+    "balls": {
+     "gloss": 0.7,
+     "disc": true,
+     "main": [
+      {
+       "to": 999,
+       "body": "#209869"
+      }
+     ]
+    },
+    "attribution": "Brazil results: ValorFinal (valorfinal.com.br), CC BY 4.0"
+   }
+  },
+  {
+   "id": "br-quina",
+   "name": "Quina",
+   "draws": 7198,
+   "latest": "2026-12-29",
+   "updated": "2026-12-30T04:04:35Z",
+   "attribution": "Brazil results: ValorFinal (valorfinal.com.br), CC BY 4.0",
+   "spec": {
+    "id": "br-quina",
+    "name": "Quina",
+    "country": "BR",
+    "currency": "BRL",
+    "eras": [
+     {
+      "from": "1994-03-01",
+      "to": null,
+      "k": 5,
+      "n": 80
+     }
+    ],
+    "schedule": {
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "time": "21:00",
+     "tz": {
+      "utc": -3,
+      "dst": "none"
+     },
+     "dayTimes": {
+      "7": "11:00"
+     }
+    },
+    "look": {
+     "primary": "#5A4BFF",
+     "secondary": "#F2C230",
+     "bonus": "#5A4BFF"
+    },
+    "balls": {
+     "gloss": 0.7,
+     "disc": true,
+     "main": [
+      {
+       "to": 999,
+       "body": "#260085"
+      }
+     ]
+    },
+    "attribution": "Brazil results: ValorFinal (valorfinal.com.br), CC BY 4.0"
+   }
+  },
+  {
+   "id": "br-timemania",
+   "name": "Timemania",
+   "draws": 2486,
+   "latest": "2026-12-29",
+   "updated": "2026-12-30T04:04:35Z",
+   "attribution": "Brazil results: ValorFinal (valorfinal.com.br), CC BY 4.0",
+   "spec": {
+    "id": "br-timemania",
+    "name": "Timemania",
+    "country": "BR",
+    "currency": "BRL",
+    "eras": [
+     {
+      "from": "2008-03-01",
+      "to": null,
+      "k": 7,
+      "n": 80
+     }
+    ],
+    "schedule": {
+     "days": [
+      2,
+      4,
+      7
+     ],
+     "time": "21:00",
+     "tz": {
+      "utc": -3,
+      "dst": "none"
+     },
+     "dayTimes": {
+      "7": "11:00"
+     }
+    },
+    "look": {
+     "primary": "#2FBF4A",
+     "secondary": "#F2E230",
+     "bonus": "#2FBF4A"
+    },
+    "balls": {
+     "gloss": 0.7,
+     "disc": true,
+     "main": [
+      {
+       "to": 999,
+       "body": "#1E8F35"
+      }
+     ]
+    },
+    "attribution": "Brazil results: ValorFinal (valorfinal.com.br), CC BY 4.0"
+   }
+  },
   {
    "id": "de-6aus49",
    "name": "Lotto 6aus49",
    "draws": 5076,
    "latest": "2026-12-26",
-   "updated": "2026-12-29T20:17:11Z"
+   "updated": "2026-12-29T20:17:11Z",
+   "spec": {
+    "id": "de-6aus49",
+    "name": "Lotto 6aus49",
+    "country": "DE",
+    "currency": "EUR",
+    "bonusName": "Superzahl",
+    "eras": [
+     {
+      "from": "1955-10-09",
+      "to": null,
+      "k": 6,
+      "n": 49,
+      "bk": 0,
+      "bn": 0,
+      "price": 1.2
+     }
+    ],
+    "schedule": {
+     "days": [
+      3,
+      6
+     ],
+     "time": "19:00",
+     "tz": {
+      "utc": 1,
+      "dst": "eu"
+     }
+    },
+    "look": {
+     "primary": "#F5DC3C",
+     "secondary": "#3BD687",
+     "bonus": "#F5DC3C"
+    },
+    "balls": {
+     "gloss": 0.35,
+     "main": [
+      {
+       "to": 99,
+       "body": "#F3F2EE",
+       "white": true
+      }
+     ]
+    }
+   }
   },
   {
    "id": "eu-eurojackpot",
@@ -14,14 +454,141 @@
    "draws": 1019,
    "latest": "2026-12-25",
    "updated": "2026-12-29T20:17:11Z",
-   "attribution": "Eurojackpot history: lotto-predictions.com (CC BY 4.0)"
+   "attribution": "Eurojackpot history: lotto-predictions.com (CC BY 4.0)",
+   "spec": {
+    "id": "eu-eurojackpot",
+    "name": "Eurojackpot",
+    "country": "EU",
+    "currency": "EUR",
+    "bonusName": "Euro number",
+    "eras": [
+     {
+      "from": "2012-03-23",
+      "to": "2014-10-09",
+      "k": 5,
+      "n": 50,
+      "bk": 2,
+      "bn": 8
+     },
+     {
+      "from": "2014-10-10",
+      "to": "2022-03-24",
+      "k": 5,
+      "n": 50,
+      "bk": 2,
+      "bn": 10
+     },
+     {
+      "from": "2022-03-25",
+      "to": null,
+      "k": 5,
+      "n": 50,
+      "bk": 2,
+      "bn": 12,
+      "price": 2
+     }
+    ],
+    "schedule": {
+     "days": [
+      2,
+      5
+     ],
+     "time": "21:00",
+     "tz": {
+      "utc": 1,
+      "dst": "eu"
+     }
+    },
+    "look": {
+     "primary": "#FF9F1C",
+     "secondary": "#14C8B4",
+     "bonus": "#FF9F1C"
+    },
+    "balls": {
+     "gloss": 0.9,
+     "main": [
+      {
+       "to": 99,
+       "body": "#F5D000"
+      }
+     ]
+    },
+    "attribution": "Eurojackpot history: lotto-predictions.com (CC BY 4.0)"
+   }
   },
   {
    "id": "eu-euromillions",
    "name": "EuroMillions",
-   "draws": 2004,
-   "latest": "2026-12-25",
-   "updated": "2026-12-29T20:17:11Z"
+   "draws": 2005,
+   "latest": "2026-12-29",
+   "updated": "2026-12-30T04:04:35Z",
+   "spec": {
+    "id": "eu-euromillions",
+    "name": "EuroMillions",
+    "country": "EU",
+    "currency": "EUR",
+    "bonusName": "Lucky Star",
+    "eras": [
+     {
+      "from": "2004-02-13",
+      "to": "2011-05-09",
+      "k": 5,
+      "n": 50,
+      "bk": 2,
+      "bn": 9
+     },
+     {
+      "from": "2011-05-10",
+      "to": "2016-09-23",
+      "k": 5,
+      "n": 50,
+      "bk": 2,
+      "bn": 11
+     },
+     {
+      "from": "2016-09-24",
+      "to": null,
+      "k": 5,
+      "n": 50,
+      "bk": 2,
+      "bn": 12,
+      "price": 2.5
+     }
+    ],
+    "schedule": {
+     "days": [
+      2,
+      5
+     ],
+     "time": "21:00",
+     "tz": {
+      "utc": 1,
+      "dst": "eu"
+     }
+    },
+    "look": {
+     "primary": "#3E7BFF",
+     "secondary": "#9B6BFF",
+     "bonus": "#FFD84A",
+     "bonusStar": true
+    },
+    "balls": {
+     "gloss": 0.6,
+     "disc": true,
+     "main": [
+      {
+       "to": 99,
+       "body": "#9E1B2A"
+      }
+     ],
+     "bonus": [
+      {
+       "to": 99,
+       "body": "#F0A81E"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "it-superenalotto",
@@ -29,7 +596,86 @@
    "draws": 4327,
    "latest": "2026-12-29",
    "updated": "2026-12-30T01:58:27Z",
-   "attribution": "SuperEnalotto history: La Scimmia Vince, Federico Di Luca (CC BY 4.0)"
+   "attribution": "SuperEnalotto history: La Scimmia Vince, Federico Di Luca (CC BY 4.0)",
+   "spec": {
+    "id": "it-superenalotto",
+    "name": "SuperEnalotto",
+    "country": "IT",
+    "currency": "EUR",
+    "bonusName": "SuperStar",
+    "eras": [
+     {
+      "from": "1997-12-03",
+      "to": "2009-06-30",
+      "k": 6,
+      "n": 90,
+      "bk": 0,
+      "bn": 0
+     },
+     {
+      "from": "2009-07-01",
+      "to": null,
+      "k": 6,
+      "n": 90,
+      "bk": 1,
+      "bn": 90,
+      "price": 1
+     }
+    ],
+    "schedule": {
+     "days": [
+      2,
+      4,
+      5,
+      6
+     ],
+     "time": "20:00",
+     "tz": {
+      "utc": 1,
+      "dst": "eu"
+     }
+    },
+    "look": {
+     "primary": "#2BD67B",
+     "secondary": "#22B8E6",
+     "bonus": "#2BD67B"
+    },
+    "balls": {
+     "gloss": 0.6,
+     "main": [
+      {
+       "to": 15,
+       "body": "#1F5FB5",
+       "ink": "#F7F7F5"
+      },
+      {
+       "to": 30,
+       "body": "#1C1C1E",
+       "ink": "#F7F7F5"
+      },
+      {
+       "to": 45,
+       "body": "#E02020",
+       "ink": "#F7F7F5"
+      },
+      {
+       "to": 60,
+       "body": "#F5C800"
+      },
+      {
+       "to": 75,
+       "body": "#1E9E4A",
+       "ink": "#F7F7F5"
+      },
+      {
+       "to": 99,
+       "body": "#F2F1EC",
+       "white": true
+      }
+     ]
+    },
+    "attribution": "SuperEnalotto history: La Scimmia Vince, Federico Di Luca (CC BY 4.0)"
+   }
   },
   {
    "id": "lb-loto",
@@ -37,7 +683,72 @@
    "draws": 2479,
    "latest": "2026-12-28",
    "updated": "2026-12-29T23:15:42Z",
-   "attribution": "Loto Libanais results: La Libanaise des Jeux (lldj.com)"
+   "attribution": "Loto Libanais results: La Libanaise des Jeux (lldj.com)",
+   "spec": {
+    "id": "lb-loto",
+    "name": "Loto Libanais",
+    "country": "LB",
+    "currency": "LBP",
+    "bonusName": "Complementary",
+    "eras": [
+     {
+      "from": "2002-01-01",
+      "to": null,
+      "k": 6,
+      "n": 42,
+      "bk": 1,
+      "bn": 42,
+      "bonusFromMain": true
+     }
+    ],
+    "schedule": {
+     "days": [
+      1,
+      4
+     ],
+     "time": "18:45",
+     "tz": {
+      "utc": 2,
+      "dst": "eu"
+     }
+    },
+    "look": {
+     "primary": "#E8343F",
+     "secondary": "#14B37A",
+     "bonus": "#14B37A"
+    },
+    "balls": {
+     "gloss": 0.7,
+     "disc": true,
+     "main": [
+      {
+       "to": 6,
+       "body": "#C0322B"
+      },
+      {
+       "to": 12,
+       "body": "#C22CB8"
+      },
+      {
+       "to": 24,
+       "body": "#E1A80E"
+      },
+      {
+       "to": 30,
+       "body": "#4D9D58"
+      },
+      {
+       "to": 36,
+       "body": "#3F56AA"
+      },
+      {
+       "to": 99,
+       "body": "#E17007"
+      }
+     ]
+    },
+    "attribution": "Loto Libanais results: La Libanaise des Jeux (lldj.com)"
+   }
   },
   {
    "id": "uk-lotto",
@@ -45,21 +756,440 @@
    "draws": 3294,
    "latest": "2026-12-26",
    "updated": "2026-12-29T20:17:11Z",
-   "attribution": "UK Lotto history: lotto-predictions.com (CC BY 4.0)"
+   "attribution": "UK Lotto history: lotto-predictions.com (CC BY 4.0)",
+   "spec": {
+    "id": "uk-lotto",
+    "name": "UK Lotto",
+    "country": "GB",
+    "currency": "GBP",
+    "bonusName": "Bonus Ball",
+    "eras": [
+     {
+      "from": "1994-11-19",
+      "to": "2015-10-09",
+      "k": 6,
+      "n": 49,
+      "bk": 1,
+      "bn": 49,
+      "bonusFromMain": true,
+      "price": 1
+     },
+     {
+      "from": "2015-10-10",
+      "to": "2026-06-09",
+      "k": 6,
+      "n": 59,
+      "bk": 1,
+      "bn": 59,
+      "bonusFromMain": true,
+      "price": 2
+     },
+     {
+      "from": "2026-06-10",
+      "to": null,
+      "k": 6,
+      "n": 59,
+      "bk": 1,
+      "bn": 59,
+      "bonusFromMain": true,
+      "price": 2
+     }
+    ],
+    "schedule": {
+     "days": [
+      3,
+      6
+     ],
+     "time": "20:00",
+     "tz": {
+      "utc": 0,
+      "dst": "eu"
+     }
+    },
+    "look": {
+     "primary": "#FF4FA3",
+     "secondary": "#FF8A3D",
+     "bonus": "#FF4FA3"
+    },
+    "balls": {
+     "gloss": 0.4,
+     "pad2": true,
+     "main": [
+      {
+       "to": 9,
+       "body": "#ECE8E0",
+       "white": true
+      },
+      {
+       "to": 19,
+       "body": "#6FA8D6"
+      },
+      {
+       "to": 29,
+       "body": "#E8839C"
+      },
+      {
+       "to": 39,
+       "body": "#3FAE5C"
+      },
+      {
+       "to": 49,
+       "body": "#E2C044"
+      },
+      {
+       "to": 99,
+       "body": "#8E6BBF"
+      }
+     ]
+    },
+    "attribution": "UK Lotto history: lotto-predictions.com (CC BY 4.0)"
+   }
   },
   {
    "id": "us-megamillions",
    "name": "Mega Millions",
    "draws": 2569,
    "latest": "2026-12-25",
-   "updated": "2026-12-29T20:17:11Z"
+   "updated": "2026-12-29T20:17:11Z",
+   "spec": {
+    "id": "us-megamillions",
+    "name": "Mega Millions",
+    "country": "US",
+    "currency": "USD",
+    "bonusName": "Mega Ball",
+    "eras": [
+     {
+      "from": "2002-05-15",
+      "to": "2005-06-21",
+      "k": 5,
+      "n": 52,
+      "bk": 1,
+      "bn": 52,
+      "price": 1
+     },
+     {
+      "from": "2005-06-22",
+      "to": "2013-10-18",
+      "k": 5,
+      "n": 56,
+      "bk": 1,
+      "bn": 46,
+      "price": 1
+     },
+     {
+      "from": "2013-10-19",
+      "to": "2017-10-27",
+      "k": 5,
+      "n": 75,
+      "bk": 1,
+      "bn": 15,
+      "price": 1
+     },
+     {
+      "from": "2017-10-28",
+      "to": "2025-04-07",
+      "k": 5,
+      "n": 70,
+      "bk": 1,
+      "bn": 25,
+      "price": 2
+     },
+     {
+      "from": "2025-04-08",
+      "to": null,
+      "k": 5,
+      "n": 70,
+      "bk": 1,
+      "bn": 24,
+      "price": 5
+     }
+    ],
+    "schedule": {
+     "days": [
+      2,
+      5
+     ],
+     "time": "23:00",
+     "tz": {
+      "utc": -5,
+      "dst": "us"
+     }
+    },
+    "look": {
+     "primary": "#FFC53D",
+     "secondary": "#3D7BFF",
+     "bonus": "#FFC53D"
+    },
+    "balls": {
+     "gloss": 0.55,
+     "main": [
+      {
+       "to": 99,
+       "body": "#F4F2EC",
+       "white": true
+      }
+     ],
+     "bonus": [
+      {
+       "to": 99,
+       "body": "#F2C230"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "us-millionaire",
+   "name": "Millionaire for Life",
+   "draws": 310,
+   "latest": "2026-12-28",
+   "updated": "2026-12-30T04:04:35Z",
+   "attribution": "New York results: New York State Gaming Commission, via data.ny.gov (OPEN-NY terms)",
+   "spec": {
+    "id": "us-millionaire",
+    "name": "Millionaire for Life",
+    "country": "US",
+    "currency": "USD",
+    "bonusName": "Millionaire Ball",
+    "eras": [
+     {
+      "from": "2026-02-22",
+      "to": null,
+      "k": 5,
+      "n": 58,
+      "bk": 1,
+      "bn": 5,
+      "price": 5
+     }
+    ],
+    "schedule": {
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "time": "23:15",
+     "tz": {
+      "utc": -5,
+      "dst": "us"
+     }
+    },
+    "look": {
+     "primary": "#2FBF71",
+     "secondary": "#F2C230",
+     "bonus": "#F2C230"
+    },
+    "balls": {
+     "gloss": 0.55,
+     "main": [
+      {
+       "to": 999,
+       "body": "#F4F2EC",
+       "white": true
+      }
+     ],
+     "bonus": [
+      {
+       "to": 999,
+       "body": "#F2C230"
+      }
+     ]
+    },
+    "attribution": "New York results: New York State Gaming Commission, via data.ny.gov (OPEN-NY terms)"
+   }
+  },
+  {
+   "id": "us-ny-lotto",
+   "name": "NY Lotto",
+   "draws": 2639,
+   "latest": "2026-12-26",
+   "updated": "2026-12-30T04:04:35Z",
+   "attribution": "New York results: New York State Gaming Commission, via data.ny.gov (OPEN-NY terms)",
+   "spec": {
+    "id": "us-ny-lotto",
+    "name": "NY Lotto",
+    "country": "US",
+    "currency": "USD",
+    "bonusName": "Bonus",
+    "eras": [
+     {
+      "from": "2001-09-01",
+      "to": null,
+      "k": 6,
+      "n": 59,
+      "bk": 1,
+      "bn": 59,
+      "bonusFromMain": true,
+      "price": 1
+     }
+    ],
+    "schedule": {
+     "days": [
+      3,
+      6
+     ],
+     "time": "20:15",
+     "tz": {
+      "utc": -5,
+      "dst": "us"
+     }
+    },
+    "look": {
+     "primary": "#3E8BFF",
+     "secondary": "#FF7A3D",
+     "bonus": "#FF7A3D"
+    },
+    "balls": {
+     "gloss": 0.55,
+     "main": [
+      {
+       "to": 999,
+       "body": "#F4F2EC",
+       "white": true
+      }
+     ]
+    },
+    "attribution": "New York results: New York State Gaming Commission, via data.ny.gov (OPEN-NY terms)"
+   }
+  },
+  {
+   "id": "us-ny-take5",
+   "name": "Take 5",
+   "draws": 12816,
+   "latest": "2026-12-28",
+   "updated": "2026-12-30T04:04:35Z",
+   "attribution": "New York results: New York State Gaming Commission, via data.ny.gov (OPEN-NY terms)",
+   "spec": {
+    "id": "us-ny-take5",
+    "name": "Take 5",
+    "country": "US",
+    "currency": "USD",
+    "eras": [
+     {
+      "from": "1992-01-01",
+      "to": null,
+      "k": 5,
+      "n": 39,
+      "price": 1
+     }
+    ],
+    "schedule": {
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "time": [
+      "14:30",
+      "22:30"
+     ],
+     "tz": {
+      "utc": -5,
+      "dst": "us"
+     }
+    },
+    "look": {
+     "primary": "#FF5A8A",
+     "secondary": "#3EC5FF",
+     "bonus": "#FF5A8A"
+    },
+    "balls": {
+     "gloss": 0.55,
+     "main": [
+      {
+       "to": 999,
+       "body": "#F4F2EC",
+       "white": true
+      }
+     ]
+    },
+    "attribution": "New York results: New York State Gaming Commission, via data.ny.gov (OPEN-NY terms)"
+   }
   },
   {
    "id": "us-powerball",
    "name": "Powerball",
    "draws": 2044,
    "latest": "2026-12-28",
-   "updated": "2026-12-29T20:17:11Z"
+   "updated": "2026-12-29T20:17:11Z",
+   "spec": {
+    "id": "us-powerball",
+    "name": "Powerball",
+    "country": "US",
+    "currency": "USD",
+    "bonusName": "Powerball",
+    "eras": [
+     {
+      "from": "2009-01-07",
+      "to": "2012-01-14",
+      "k": 5,
+      "n": 59,
+      "bk": 1,
+      "bn": 39,
+      "price": 1
+     },
+     {
+      "from": "2012-01-15",
+      "to": "2015-10-06",
+      "k": 5,
+      "n": 59,
+      "bk": 1,
+      "bn": 35,
+      "price": 2
+     },
+     {
+      "from": "2015-10-07",
+      "to": null,
+      "k": 5,
+      "n": 69,
+      "bk": 1,
+      "bn": 26,
+      "price": 2
+     }
+    ],
+    "schedule": {
+     "days": [
+      1,
+      3,
+      6
+     ],
+     "time": "22:59",
+     "tz": {
+      "utc": -5,
+      "dst": "us"
+     }
+    },
+    "look": {
+     "primary": "#FF3B5C",
+     "secondary": "#7B5CFF",
+     "bonus": "#FF3B5C"
+    },
+    "balls": {
+     "gloss": 0.5,
+     "main": [
+      {
+       "to": 99,
+       "body": "#F4F1EA",
+       "white": true
+      }
+     ],
+     "bonus": [
+      {
+       "to": 99,
+       "body": "#D62828",
+       "ink": "#F7F7F5"
+      }
+     ]
+    }
+   }
   }
  ]
 }
