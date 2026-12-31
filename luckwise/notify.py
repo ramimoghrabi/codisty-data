@@ -28,13 +28,32 @@ TITLE = {
     "ar": "صدرت نتائج {name}",
 }
 TAP = {
-    "default": "Tap to check your tickets.",
-    "pt": "Toque para conferir seus jogos.",
-    "es": "Toca para comprobar tus boletos.",
-    "it": "Tocca per controllare le tue giocate.",
-    "de": "Tippe, um deine Tipps zu prüfen.",
-    "fr": "Touchez pour vérifier vos grilles.",
-    "ar": "اضغط لتتحقق من بطاقاتك.",
+    "default": "Tap for the full results.",
+    "pt": "Toque para ver o resultado completo.",
+    "es": "Toca para ver los resultados completos.",
+    "it": "Tocca per i risultati completi.",
+    "de": "Tippe für alle Ergebnisse.",
+    "fr": "Touchez pour voir tous les résultats.",
+    "ar": "اضغط لرؤية النتائج كاملة.",
+}
+# Devices with saved tickets waiting for this draw follow "tk.<game>" and get this version instead.
+TITLE_TK = {
+    "default": "{name}: did your tickets win?",
+    "pt": "{name}: seus jogos ganharam?",
+    "es": "{name}: ¿ganaron tus boletos?",
+    "it": "{name}: le tue giocate hanno vinto?",
+    "de": "{name}: Haben deine Tipps gewonnen?",
+    "fr": "{name} : vos grilles ont-elles gagné ?",
+    "ar": "{name}: هل ربحت بطاقاتك؟",
+}
+TAP_TK = {
+    "default": "Tap to see how your tickets did.",
+    "pt": "Toque para ver como foram seus jogos.",
+    "es": "Toca para ver cómo les fue a tus boletos.",
+    "it": "Tocca per vedere com'è andata.",
+    "de": "Tippe, um deine Tipps zu sehen.",
+    "fr": "Touchez pour voir le résultat de vos grilles.",
+    "ar": "اضغط لترى نتيجة بطاقاتك.",
 }
 SECOND = {"default": "2nd draw", "pt": "2º sorteio", "es": "2.º sorteo", "it": "2ª estrazione", "de": "2. Ziehung",
           "fr": "2e tirage", "ar": "السحب الثاني"}
@@ -62,26 +81,43 @@ def main():
         spec, name = index[gid].get("spec") or {}, index[gid]["name"]
         for draw in entry["draws"]:
             rnd = draw.get("round", 1)
-            texts = {}
-            for lang in TITLE:
-                title = TITLE[lang].format(name=name) + (f" ({SECOND[lang]})" if rnd == 2 else "")
-                texts[lang] = {"title": title, "body": line(spec, draw) + "\n" + TAP[lang]}
-            body = {"key": f"{gid}/{entry['date']}/{rnd}", "tag": gid, "name": f"Results: {name} {entry['date']}" + (f" #{rnd}" if rnd > 1 else ""),
-                    "texts": texts, "url": f"luckwise://game/{gid}"}
-            if not secret:
-                print("would send", body["key"], "·", texts["default"]["body"].splitlines()[0])
-                continue
-            req = urllib.request.Request(HUB, data=json.dumps(body).encode(), method="POST", headers={
-                "Content-Type": "application/json", "X-Hub-App": APP, "X-Hub-Key": APP_KEY, "X-Hub-Secret": secret,
-                "User-Agent": "luckwise-results"})
-            try:
-                with urllib.request.urlopen(req, timeout=30) as r:
-                    ans = json.load(r)
-                print(body["key"], "→", "already sent" if ans.get("duplicate") else f"{ans.get('status')} to {ans.get('total')} devices")
-                sent += 0 if ans.get("duplicate") else 1
-            except Exception as e:  # one failed game never blocks the others
-                print(f"!! {body['key']}: {e}", file=sys.stderr)
+            for tickets in (True, False):
+                body = alert(gid, name, spec, entry["date"], draw, rnd, tickets)
+                sent += send(body, secret)
     print(f"{sent} new alert(s)")
+
+
+def alert(gid, name, spec, date, draw, rnd, tickets):
+    """Ticket holders ("tk.<game>") first; the general alert then skips them."""
+    texts = {}
+    for lang in TITLE:
+        title = (TITLE_TK if tickets else TITLE)[lang].format(name=name) + (f" ({SECOND[lang]})" if rnd == 2 else "")
+        texts[lang] = {"title": title, "body": line(spec, draw) + "\n" + (TAP_TK if tickets else TAP)[lang]}
+    key = f"{gid}/{date}/{rnd}" + ("/tk" if tickets else "")
+    body = {"key": key, "tag": f"tk.{gid}" if tickets else gid,
+            "name": f"Results: {name} {date}" + (f" #{rnd}" if rnd > 1 else "") + (" (tickets)" if tickets else ""),
+            "texts": texts, "url": f"luckwise://game/{gid}"}
+    if not tickets:
+        body["not_tag"] = f"tk.{gid}"
+    return body
+
+
+def send(body, secret):
+    texts = body["texts"]
+    if not secret:
+        print("would send", body["key"], "·", texts["default"]["title"], "·", texts["default"]["body"].splitlines()[0])
+        return 0
+    req = urllib.request.Request(HUB, data=json.dumps(body).encode(), method="POST", headers={
+        "Content-Type": "application/json", "X-Hub-App": APP, "X-Hub-Key": APP_KEY, "X-Hub-Secret": secret,
+        "User-Agent": "luckwise-results"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            ans = json.load(r)
+        print(body["key"], "→", "already sent" if ans.get("duplicate") else f"{ans.get('status')} to {ans.get('total')} devices")
+        return 0 if ans.get("duplicate") else 1
+    except Exception as e:  # one failed game never blocks the others
+        print(f"!! {body['key']}: {e}", file=sys.stderr)
+        return 0
 
 
 if __name__ == "__main__":

@@ -12,9 +12,9 @@ permissions:
 
 jobs:
   check:
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - run: swift build -c release --package-path pennyplate/validator
+      - run: swift --version && swift build -c release --package-path pennyplate/validator
       - run: pennyplate/validator/.build/release/pennycheck check --catalog public/pennyplate/catalog.json --recipes public/pennyplate/recipes.json
