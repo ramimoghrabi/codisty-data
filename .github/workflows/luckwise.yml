@@ -1,9 +1,9 @@
-# Luckwise: lottery results. Every 3 hours, fetch every game's history,
-# publish only the games that changed, and deploy if anything did.
-name: Luckwise results
+# Luckwise: lottery results. Since 2026-12-31 this runs on Codisty's own
+# server every 10 minutes (~/data-jobs/luckwise.sh on the codisty.com host),
+# which also serves data.codisty.com. This workflow is kept for manual runs
+# only; its schedule is off so the two never overlap.
+name: Luckwise results (manual)
 on:
-  schedule:
-    - cron: "23 */3 * * *"
   workflow_dispatch:
 
 concurrency:
