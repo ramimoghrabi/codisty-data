@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-31T01:34:12Z",
+ "updated": "2026-12-31T11:18:54Z",
  "catalog": 2,
  "games": [
   {
    "id": "br-diadesorte",
    "name": "Dia de Sorte",
-   "draws": 1384,
-   "latest": "2026-12-29",
-   "updated": "2026-12-30T04:04:35Z",
+   "draws": 1385,
+   "latest": "2026-12-30",
+   "updated": "2026-12-31T11:18:54Z",
    "attribution": "Brazil results: ValorFinal (valorfinal.com.br), CC BY 4.0",
    "spec": {
     "id": "br-diadesorte",
@@ -84,9 +84,9 @@
   {
    "id": "br-duplasena",
    "name": "Dupla Sena",
-   "draws": 6098,
-   "latest": "2026-12-28",
-   "updated": "2026-12-30T04:04:35Z",
+   "draws": 6100,
+   "latest": "2026-12-30",
+   "updated": "2026-12-31T11:18:54Z",
    "attribution": "Brazil results: ValorFinal (valorfinal.com.br), CC BY 4.0",
    "spec": {
     "id": "br-duplasena",
@@ -203,9 +203,9 @@
   {
    "id": "br-maismilionaria",
    "name": "+Milion\u00e1ria",
-   "draws": 419,
-   "latest": "2026-12-27",
-   "updated": "2026-12-30T04:04:35Z",
+   "draws": 420,
+   "latest": "2026-12-30",
+   "updated": "2026-12-31T11:18:54Z",
    "attribution": "Brazil results: ValorFinal (valorfinal.com.br), CC BY 4.0",
    "spec": {
     "id": "br-maismilionaria",
@@ -853,9 +853,9 @@
   {
    "id": "uk-lotto",
    "name": "UK Lotto",
-   "draws": 3294,
-   "latest": "2026-12-26",
-   "updated": "2026-12-29T20:17:11Z",
+   "draws": 3296,
+   "latest": "2026-12-30",
+   "updated": "2026-12-31T11:18:54Z",
    "attribution": "UK Lotto history: lotto-predictions.com (CC BY 4.0)",
    "spec": {
     "id": "uk-lotto",
@@ -1060,9 +1060,9 @@
   {
    "id": "us-millionaire",
    "name": "Millionaire for Life",
-   "draws": 311,
-   "latest": "2026-12-29",
-   "updated": "2026-12-30T10:57:52Z",
+   "draws": 312,
+   "latest": "2026-12-30",
+   "updated": "2026-12-31T11:18:54Z",
    "attribution": "New York results: New York State Gaming Commission, via data.ny.gov (OPEN-NY terms)",
    "spec": {
     "id": "us-millionaire",
@@ -1135,9 +1135,9 @@
   {
    "id": "us-ny-lotto",
    "name": "NY Lotto",
-   "draws": 2639,
-   "latest": "2026-12-26",
-   "updated": "2026-12-30T04:04:35Z",
+   "draws": 2640,
+   "latest": "2026-12-30",
+   "updated": "2026-12-31T11:18:54Z",
    "attribution": "New York results: New York State Gaming Commission, via data.ny.gov (OPEN-NY terms)",
    "spec": {
     "id": "us-ny-lotto",
@@ -1196,9 +1196,9 @@
   {
    "id": "us-ny-take5",
    "name": "Take 5",
-   "draws": 12818,
-   "latest": "2026-12-29",
-   "updated": "2026-12-30T10:57:52Z",
+   "draws": 12820,
+   "latest": "2026-12-30",
+   "updated": "2026-12-31T11:18:54Z",
    "attribution": "New York results: New York State Gaming Commission, via data.ny.gov (OPEN-NY terms)",
    "spec": {
     "id": "us-ny-take5",
@@ -1260,9 +1260,9 @@
   {
    "id": "us-powerball",
    "name": "Powerball",
-   "draws": 2044,
-   "latest": "2026-12-28",
-   "updated": "2026-12-29T20:17:11Z",
+   "draws": 2045,
+   "latest": "2026-12-30",
+   "updated": "2026-12-31T11:18:54Z",
    "spec": {
     "id": "us-powerball",
     "name": "Powerball",
