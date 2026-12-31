@@ -49,6 +49,42 @@ def line(spec, draw):
     return nums
 
 
+def digit_line(spec, entry):
+    """Yawmiyeh: "3: 5 3 7 · 4: 1 5 5 2 · 5: 1 1 9 4 6"; Zeed: "9 9 5 3 8"."""
+    groups = entry["groups"]
+    if len(groups) == 1:
+        return " ".join(str(x) for x in groups[0])
+    return " · ".join(f"{len(g)}: " + " ".join(str(x) for x in g) for g in groups)
+
+
+def digit_alerts(latest_file, index_file, fresh, secret):
+    """The same "results are in" push for the digit games (Yawmiyeh, Zeed)."""
+    specs = {g["id"]: g for g in index_file.get("digits", [])}
+    sent = 0
+    for gid, entry in sorted((latest_file.get("digits") or {}).items()):
+        if entry["date"] not in fresh or gid not in specs:
+            continue
+        name = specs[gid]["name"]
+        texts = {lang: {"title": TITLE[lang].format(name=name), "body": digit_line(specs[gid].get("spec") or {}, entry) + "\n" + TAP[lang]}
+                 for lang in TITLE}
+        body = {"key": f"{gid}/{entry['date']}/1", "tag": gid, "name": f"Results: {name} {entry['date']}",
+                "texts": texts, "url": f"luckwise://game/{gid}"}
+        if not secret:
+            print("would send", body["key"], "·", texts["default"]["body"].splitlines()[0])
+            continue
+        req = urllib.request.Request(HUB, data=json.dumps(body).encode(), method="POST", headers={
+            "Content-Type": "application/json", "X-Hub-App": APP, "X-Hub-Key": APP_KEY, "X-Hub-Secret": secret,
+            "User-Agent": "luckwise-results"})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                ans = json.load(r)
+            print(body["key"], "→", "already sent" if ans.get("duplicate") else f"{ans.get('status')} to {ans.get('total')} devices")
+            sent += 0 if ans.get("duplicate") else 1
+        except Exception as e:
+            print(f"!! {body['key']}: {e}", file=sys.stderr)
+    return sent
+
+
 def main():
     latest = json.load(open(os.path.join(PUBLIC, "latest.json")))["games"]
     index = {g["id"]: g for g in json.load(open(os.path.join(PUBLIC, "index.json")))["games"]}
@@ -81,6 +117,8 @@ def main():
                 sent += 0 if ans.get("duplicate") else 1
             except Exception as e:  # one failed game never blocks the others
                 print(f"!! {body['key']}: {e}", file=sys.stderr)
+    sent += digit_alerts(json.load(open(os.path.join(PUBLIC, "latest.json"))),
+                         json.load(open(os.path.join(PUBLIC, "index.json"))), fresh, secret)
     print(f"{sent} new alert(s)")
 
 

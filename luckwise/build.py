@@ -346,6 +346,7 @@ def main():
     failed = False
     changed = False
 
+    digit_ids = {g["id"] for g in _CATALOG.get("digits", [])}
     for game, source in SOURCES.items():
         if args.only and game != args.only:
             continue
@@ -384,10 +385,19 @@ def main():
         if gid in SPECS and entry.get("spec") != SPECS[gid]:
             entry["spec"] = SPECS[gid]
             changed = True
+    # Digit games (Yawmiyeh, Zeed) live in their own "digits" sections.
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import digits as digit_games
+    latest_digits = {}
+    specs = [g for g in _CATALOG.get("digits", []) if not args.only or g["id"] == args.only]
+    if specs:
+        dchanged, dfailed = digit_games.run(specs, args.out, now, index, latest_digits, SSL_CTX)
+        changed, failed = changed or dchanged, failed or dfailed
     if changed or not os.path.exists(index_path):
-        index = {"updated": now, "catalog": _CATALOG.get("version", 1), "games": sorted(by_id.values(), key=lambda g: g["id"])}
+        index = {"updated": now, "catalog": _CATALOG.get("version", 1), "games": sorted(by_id.values(), key=lambda g: g["id"]),
+                 "digits": [g for g in index.get("digits", []) if g["id"] in digit_ids]}
         json.dump(index, open(index_path, "w"), indent=1)
-    write_latest(args.out, by_id, now)
+    write_latest(args.out, by_id, now, latest_digits if specs else None)
     sys.exit(1 if failed else 0)
 
 
@@ -432,7 +442,7 @@ def jackpots():
     return out
 
 
-def write_latest(out, by_id, now):
+def write_latest(out, by_id, now, digits=None):
     """latest.json: every game's draws on its latest date (a few KB), for the
     Home Screen widgets and the result alerts. Rewritten only when it changes."""
     import os
@@ -449,12 +459,15 @@ def write_latest(out, by_id, now):
         rounds = [{"main": dr[1], "bonus": dr[2] if len(dr) > 2 else [], **({"round": dr[3]} if len(dr) > 3 else {})}
                   for dr in draws if dr[0] == day]
         games[gid] = {"date": day, "draws": rounds}
-    old = None
+    old, old_digits = None, None
     if os.path.exists(path):
         try:
-            old = json.load(open(path)).get("games")
+            prev = json.load(open(path))
+            old, old_digits = prev.get("games"), prev.get("digits")
         except ValueError:
             pass
+    # Games this run skipped (or --only left out) keep their last entries.
+    digits = {**(old_digits or {}), **(digits or {})}
     jp = jackpots()
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     for gid, g in games.items():
@@ -465,8 +478,8 @@ def write_latest(out, by_id, now):
             prev = ((old or {}).get(gid) or {}).get("jackpot")
             if prev and prev.get("draw", "") >= today:
                 g["jackpot"] = prev
-    if old != games:
-        json.dump({"updated": now, "games": games}, open(path, "w"), separators=(",", ":"))
+    if old != games or (old_digits or {}) != digits:
+        json.dump({"updated": now, "games": games, **({"digits": digits} if digits else {})}, open(path, "w"), separators=(",", ":"))
 
 
 if __name__ == "__main__":

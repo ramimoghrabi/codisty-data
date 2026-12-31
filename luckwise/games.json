@@ -1205,5 +1205,87 @@
    },
    "attribution": "Brazil results: ValorFinal (valorfinal.com.br), CC BY 4.0"
   }
+ ],
+ "digits": [
+  {
+   "id": "lb-yawmiyeh",
+   "name": "Yawmiyeh",
+   "country": "LB",
+   "currency": "LBP",
+   "kind": "digits",
+   "game": "yawmiyeh",
+   "groups": [
+    {
+     "label": "Yawmiyeh 3",
+     "count": 3
+    },
+    {
+     "label": "Yawmiyeh 4",
+     "count": 4
+    },
+    {
+     "label": "Yawmiyeh 5",
+     "count": 5
+    }
+   ],
+   "prizes": {
+    "3": {
+     "exact": 400,
+     "anyOrder": 70
+    },
+    "4": {
+     "exact": 4000,
+     "anyOrder": 150
+    },
+    "5": {
+     "exact": 40000,
+     "anyOrder": 350
+    }
+   },
+   "stakes": [
+    20000,
+    40000,
+    60000,
+    80000,
+    100000,
+    120000
+   ],
+   "look": {
+    "primary": "#2F80ED",
+    "secondary": "#E8343F"
+   },
+   "attribution": "Yawmiyeh results: La Libanaise des Jeux (lldj.com)"
+  },
+  {
+   "id": "lb-zeed",
+   "name": "Zeed",
+   "country": "LB",
+   "currency": "LBP",
+   "kind": "digits",
+   "game": "zeed",
+   "addOn": "lb-loto",
+   "groups": [
+    {
+     "label": "Zeed",
+     "count": 5
+    }
+   ],
+   "schedule": {
+    "days": [
+     1,
+     4
+    ],
+    "time": "18:45",
+    "tz": {
+     "utc": 2,
+     "dst": "eu"
+    }
+   },
+   "look": {
+    "primary": "#F2A900",
+    "secondary": "#E8343F"
+   },
+   "attribution": "Zeed results: La Libanaise des Jeux (lldj.com)"
+  }
  ]
 }
