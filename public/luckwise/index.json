@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:18:54Z",
+ "updated": "2026-12-31T18:36:37Z",
  "catalog": 2,
  "games": [
   {
@@ -773,9 +773,9 @@
   {
    "id": "lb-loto",
    "name": "Loto Libanais",
-   "draws": 2479,
-   "latest": "2026-12-28",
-   "updated": "2026-12-29T23:15:42Z",
+   "draws": 2480,
+   "latest": "2026-12-31",
+   "updated": "2026-12-31T18:36:37Z",
    "attribution": "Loto Libanais results: La Libanaise des Jeux (lldj.com)",
    "spec": {
     "id": "lb-loto",
