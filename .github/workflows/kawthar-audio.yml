@@ -3,9 +3,9 @@ name: Kawthar audio
 # (Studio → Partners & audio). The key can only start the importer on the
 # server (a forced command in ~/.ssh/authorized_keys) and nothing else; all
 # the work and the pacing happen on the server.
+# The importer already runs every minute from Hostinger's Cron Jobs on Rayati's
+# server, so there is no timer here any more; "Run now" still works.
 on:
-  schedule:
-    - cron: "*/5 * * * *"
   workflow_dispatch:
   repository_dispatch:
     types: [kawthar-audio]   # "Run now" in Kawthar Studio

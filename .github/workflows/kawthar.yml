@@ -1,11 +1,8 @@
-# Rayati's library is built and published on the app's own server (Kawthar repo,
-# Studio/library). App versions up to 1.0 (101) still read it here, at
-# data.codisty.com/kawthar, so this job only copies the finished files over.
-# When the server can't be reached, the last copy stays.
-name: Kawthar library
+# Rayati's library is built on the app's own server. data.codisty.com is now
+# served from Codisty's Hostinger account, which copies it every 15 minutes
+# (~/data-jobs/kawthar.sh, hPanel cron), so this manual job is only a spare.
+name: Kawthar library (manual)
 on:
-  schedule:
-    - cron: "17 * * * *"
   workflow_dispatch:
 
 concurrency:
