@@ -1,0 +1,95 @@
+{
+ "id": "cheesy-beef-taco-pasta",
+ "title": "One-Pot Cheesy Beef Taco Pasta",
+ "summary": "Taco-night flavors and macaroni cooked together in one skillet, finished with melty cheddar and black beans.",
+ "ingredients": [
+  "1 lb ground beef",
+  "1 onion, diced",
+  "3 cloves garlic, minced",
+  "1 tbsp chili powder",
+  "1 tsp ground cumin",
+  "1 tsp paprika",
+  "1 tsp salt",
+  "1 (15 oz) can tomato sauce",
+  "2 cups water",
+  "8 oz elbow macaroni",
+  "1 (15 oz) can black beans, drained",
+  "6 oz shredded cheddar cheese",
+  "2 green onions, sliced"
+ ],
+ "query": "taco pasta",
+ "options": [
+  {
+   "n": 1,
+   "title": "My 2012 Mosaic",
+   "credit": "Girl Interrupted Eating · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/35468144810@N01/6601002351",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/7032/6601002351_9e805de74b_b.jpg"
+  },
+  {
+   "n": 2,
+   "title": "Consolation prize (54/365)",
+   "credit": "LifeSupercharger · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/8047705@N02/5472456147",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/5212/5472456147_e69e8c7f1b_b.jpg"
+  },
+  {
+   "n": 3,
+   "title": "Vesuvio Food Truck",
+   "credit": "ricardodiaz11 · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/41652235@N00/4299914740",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/2723/4299914740_fe5496f369_b.jpg"
+  },
+  {
+   "n": 4,
+   "title": "Italian Shiitake Tacos",
+   "credit": "Vegan Feast Catering · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/25128194@N02/3889033046",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/3430/3889033046_7120913bde_b.jpg"
+  },
+  {
+   "n": 5,
+   "title": "April edibles",
+   "credit": "fifikins · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/25925793@N00/4567315555",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/4045/4567315555_c15419d6dd_b.jpg"
+  },
+  {
+   "n": 6,
+   "title": "Crock Pot Taco Soup",
+   "credit": "RBerteig · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/51035786238@N01/596383553",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/1246/596383553_2f78dbbed3_b.jpg"
+  },
+  {
+   "n": 7,
+   "title": "Mmm... chicken tacos and enchiladas",
+   "credit": "jeffreyw · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/7927684@N03/8592777293",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/8391/8592777293_9234325151_b.jpg"
+  },
+  {
+   "n": 8,
+   "title": "Taqueria La Michoacana: Tacos al Pastor at $2 each",
+   "credit": "Shreveport-Bossier: Louisiana's Other Side · CC BY 2.0",
+   "page": "https://www.flickr.com/photos/57902140@N08/5380016852",
+   "license": "https://creativecommons.org/licenses/by/2.0/",
+   "src": "https://live.staticflickr.com/5206/5380016852_d976567573_b.jpg"
+  },
+  {
+   "n": 9,
+   "title": "Amy's Light & Lean Soft Taco Fiesta Bowl",
+   "credit": "theimpulsivebuy · CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/27410581@N07/5362072483",
+   "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "src": "https://live.staticflickr.com/5050/5362072483_191a8e1e50_b.jpg"
+  }
+ ]
+}
